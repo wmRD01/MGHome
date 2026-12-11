@@ -72,6 +72,30 @@
       "available": true
     },
     {
+      "id": "AI_M0",
+      "name": "AI M0",
+      "subtitle": "AI M0",
+      "folder": "BMS1GAI_M0",
+      "url": "./BMS1GAI_M0/web-mobile/index.html",
+      "available": true
+    },
+    {
+      "id": "AI_M1",
+      "name": "AI M1",
+      "subtitle": "AI M1",
+      "folder": "BMS1GAI_M1",
+      "url": "./BMS1GAI_M1/web-mobile/index.html",
+      "available": true
+    },
+    {
+      "id": "AI_M2",
+      "name": "AI M2",
+      "subtitle": "AI M2",
+      "folder": "BMS1GAI_M2",
+      "url": "./BMS1GAI_M2/web-mobile/index.html",
+      "available": true
+    },
+    {
       "id": "SI8",
       "name": "崩盤市場",
       "subtitle": "Crash Market",

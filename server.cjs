@@ -26,6 +26,7 @@ const KNOWN_GAMES = [
   ['AI', 'AIBaccaratTableGame', 'AI 百家樂', 'AI Baccarat Table Game'],
   ['AI_M0', 'BMS1GAI_M0', 'AI M0', 'AI M0'],
   ['AI_M1', 'BMS1GAI_M1', 'AI M1', 'AI M1'],
+  ['AI_M2', 'BMS1GAI_M2', 'AI M2', 'AI M2'],
   ['SI8', 'Si8_CrashMarket', '崩盤市場', 'Crash Market'],
   ['TEST', 'Test', '測試場', 'Test Build'],
 ];

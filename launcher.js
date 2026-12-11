@@ -118,6 +118,15 @@ const GAME_DETAILS = {
         description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
         theme: 'emerald',
     },
+    AI_M2: {
+        title: ['AI', 'M2'],
+        english: 'AI M2',
+        tab: 'M2',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
     SI8: {
         title: ['MZA', '風暴'],
         english: 'Crash Market',
