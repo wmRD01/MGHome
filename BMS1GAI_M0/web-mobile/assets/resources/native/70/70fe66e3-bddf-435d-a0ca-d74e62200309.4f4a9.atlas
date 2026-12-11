@@ -1,0 +1,68 @@
+MatsuriStage.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flame
+  rotate: false
+  xy: 4, 4
+  size: 459, 488
+  orig: 459, 488
+  offset: 0, 0
+  index: -1
+surf
+  rotate: false
+  xy: 514, 4
+  size: 488, 472
+  orig: 488, 472
+  offset: 0, 0
+  index: -1
+kiku
+  rotate: false
+  xy: 4, 506
+  size: 328, 328
+  orig: 328, 328
+  offset: 0, 0
+  index: -1
+wash
+  rotate: false
+  xy: 340, 506
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+glint
+  rotate: false
+  xy: 512, 506
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+foil
+  rotate: false
+  xy: 574, 506
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+drop
+  rotate: false
+  xy: 624, 506
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+ume
+  rotate: false
+  xy: 668, 506
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+kasumi
+  rotate: false
+  xy: 724, 506
+  size: 264, 72
+  orig: 264, 72
+  offset: 0, 0
+  index: -1

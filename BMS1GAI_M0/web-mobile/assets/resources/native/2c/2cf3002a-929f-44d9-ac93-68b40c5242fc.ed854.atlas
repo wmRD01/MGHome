@@ -1,0 +1,82 @@
+MatsuriFan.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+paper
+  rotate: false
+  xy: 4, 4
+  size: 1008, 518
+  orig: 1008, 518
+  offset: 0, 0
+  index: -1
+plaquette
+  rotate: false
+  xy: 6, 538
+  size: 740, 120
+  orig: 740, 120
+  offset: 0, 0
+  index: -1
+pin
+  rotate: false
+  xy: 758, 538
+  size: 36, 39
+  orig: 36, 39
+  offset: 0, 0
+  index: -1
+screen
+  rotate: false
+  xy: 804, 538
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+goldenLight
+  rotate: false
+  xy: 6, 670
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+glint
+  rotate: false
+  xy: 146, 670
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+winTitle
+  rotate: false
+  xy: 202, 672
+  size: 553, 201
+  orig: 553, 201
+  offset: 0, 0
+  index: -1
+cloudLeft
+  rotate: false
+  xy: 790, 672
+  size: 178, 113
+  orig: 178, 113
+  offset: 0, 0
+  index: -1
+cloudRight
+  rotate: false
+  xy: 790, 804
+  size: 155, 90
+  orig: 155, 90
+  offset: 0, 0
+  index: -1
+plum
+  rotate: false
+  xy: 8, 812
+  size: 96, 91
+  orig: 96, 91
+  offset: 0, 0
+  index: -1
+coin
+  rotate: false
+  xy: 117, 812
+  size: 67, 68
+  orig: 67, 68
+  offset: 0, 0
+  index: -1

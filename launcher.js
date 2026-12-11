@@ -100,6 +100,24 @@ const GAME_DETAILS = {
         description: '牌桌已就緒。\n進入 AI 百家樂的遊戲世界。',
         theme: 'emerald',
     },
+    AI_M0: {
+        title: ['AI', 'M0'],
+        english: 'AI M0',
+        tab: 'M0',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M1: {
+        title: ['AI', 'M1'],
+        english: 'AI M1',
+        tab: 'M1',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
     SI8: {
         title: ['MZA', '風暴'],
         english: 'Crash Market',
@@ -131,6 +149,12 @@ const noticeMessage = document.getElementById('notice-message');
 const retryButton = document.getElementById('retry-button');
 const prevButton = document.getElementById('tabs-prev');
 const nextButton = document.getElementById('tabs-next');
+const typeFilterSelect = document.getElementById('game-type-filter');
+const TYPE_FILTERS = {
+    all: { label: '全部遊戲', match: () => true },
+    misi: { label: 'Mi/Si', match: (id) => /^(?:M|SI)\d/i.test(id) },
+    ai: { label: 'AI', match: (id) => id !== 'AI' && /^AI/i.test(id) },
+};
 const siteRoot = new URL('.', document.baseURI);
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const entries = new Map();
@@ -143,6 +167,7 @@ let scrollFrame = 0;
 let headerHeight = 140;
 let drag = null;
 let suppressClickUntil = 0;
+let typeFilter = 'all';
 
 function motion() {
     return reducedMotion.matches ? 'auto' : 'smooth';
@@ -272,9 +297,6 @@ function renderLibrary(games) {
     library.replaceChildren(cards);
     tabs.replaceChildren(links);
     library.setAttribute('aria-busy', 'false');
-    const count = String(games.length).padStart(2, '0');
-    document.getElementById('game-count').textContent = count;
-    document.getElementById('library-count').textContent = count;
     if (!games.length) {
         const empty = document.createElement('p');
         empty.className = 'library-loading';
@@ -282,7 +304,7 @@ function renderLibrary(games) {
         library.append(empty);
     }
     activeId = null;
-    setActive(entries.has(previousActive) ? previousActive : games[0]?.id);
+    applyTypeFilter({ activate: false });
     requestAnimationFrame(() => {
         updateArrowButtons();
         let hash;
@@ -292,14 +314,56 @@ function renderLibrary(games) {
             hash = '';
         }
         const target = Array.from(entries.values()).find((entry) => entry.card.id === hash);
-        if (target)
+        if (target && !target.card.hidden)
             navigateTo(target.game.id, {
                 updateHash: false,
                 behavior: 'auto',
                 focus: false,
             });
+        else if (entries.has(previousActive) && !entries.get(previousActive).card.hidden) setActive(previousActive);
         else updateScrollPosition();
     });
+}
+
+function shownEntries() {
+    return Array.from(entries.entries()).filter(([, entry]) => !entry.card.hidden);
+}
+
+function applyTypeFilter({ activate = true } = {}) {
+    const rule = TYPE_FILTERS[typeFilter] || TYPE_FILTERS.all;
+    const visible = [];
+    for (const entry of entries.values()) {
+        const show = rule.match(entry.game.id);
+        entry.card.hidden = !show;
+        entry.tab.hidden = !show;
+        if (!show && entry.game.id === activeId) {
+            entry.tab.removeAttribute('aria-current');
+            entry.card.classList.remove('is-current');
+            activeId = null;
+        }
+        if (show) visible.push(entry);
+    }
+    const count = String(visible.length).padStart(2, '0');
+    document.getElementById('game-count').textContent = count;
+    document.getElementById('library-count').textContent = count;
+    document.getElementById('library-filter-label').textContent = rule.label;
+    document.getElementById('filter-empty')?.remove();
+    if (entries.size && !visible.length) {
+        const empty = document.createElement('p');
+        empty.id = 'filter-empty';
+        empty.className = 'library-loading';
+        empty.textContent = '這個類型目前沒有遊戲。';
+        library.append(empty);
+    }
+    tabs.scrollLeft = 0;
+    updateArrowButtons();
+    if (!activate || !visible.length) return;
+    if (!visible.some((entry) => entry.game.id === activeId))
+        navigateTo(visible[0].game.id, {
+            behavior: 'auto',
+            focus: false,
+        });
+    else requestAnimationFrame(updateScrollPosition);
 }
 
 async function loadGames() {
@@ -411,20 +475,20 @@ function navigateTo(id, { updateHash = true, behavior = motion(), focus = true }
 
 function updateScrollPosition() {
     scrollFrame = 0;
-    if (!entries.size) return;
+    const shown = shownEntries();
+    if (!shown.length) return;
     if (navigationLock && performance.now() < navigationLock.until) {
         const targetTop = entries.get(navigationLock.id)?.card.getBoundingClientRect().top;
         if (typeof targetTop === 'number' && Math.abs(targetTop - headerHeight - 24) > 4) return;
     }
     navigationLock = null;
     const activationY = headerHeight + Math.min(150, window.innerHeight * 0.2);
-    let current = entries.keys().next().value;
-    for (const [id, entry] of entries) {
+    let current = shown[0][0];
+    for (const [id, entry] of shown) {
         if (entry.card.getBoundingClientRect().top <= activationY) current = id;
         else break;
     }
-    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3)
-        current = Array.from(entries.keys()).at(-1);
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 3) current = shown.at(-1)[0];
     setActive(current);
 }
 
@@ -449,7 +513,7 @@ tabs.addEventListener('click', (event) => {
 });
 tabs.addEventListener('keydown', (event) => {
     if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
-    const links = Array.from(entries.values(), (entry) => entry.tab);
+    const links = Array.from(entries.values(), (entry) => entry.tab).filter((tab) => !tab.hidden);
     const index = links.indexOf(document.activeElement);
     if (index < 0) return;
     event.preventDefault();
@@ -557,10 +621,20 @@ window.addEventListener('hashchange', () => {
         return;
     }
     const target = Array.from(entries.values()).find((entry) => entry.card.id === hash);
-    if (target)
-        navigateTo(target.game.id, {
-            updateHash: false,
-        });
+    if (!target) return;
+    if (target.card.hidden) {
+        typeFilter = 'all';
+        typeFilterSelect.value = 'all';
+        applyTypeFilter({ activate: false });
+    }
+    navigateTo(target.game.id, {
+        updateHash: false,
+    });
+});
+typeFilterSelect.addEventListener('change', () => {
+    typeFilter = Object.hasOwn(TYPE_FILTERS, typeFilterSelect.value) ? typeFilterSelect.value : 'all';
+    navigationLock = null;
+    applyTypeFilter();
 });
 document.getElementById('back-to-top').addEventListener('click', (event) => {
     event.preventDefault();

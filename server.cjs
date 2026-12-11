@@ -24,6 +24,8 @@ const KNOWN_GAMES = [
   ['M9', 'M9_BananaPullTabs', '香蕉拉霸', 'Banana Pull Tabs'],
   ['M10', 'M10_TowerOfDiceMaster', '骰塔大師', 'Tower of Dice Master'],
   ['AI', 'AIBaccaratTableGame', 'AI 百家樂', 'AI Baccarat Table Game'],
+  ['AI_M0', 'BMS1GAI_M0', 'AI M0', 'AI M0'],
+  ['AI_M1', 'BMS1GAI_M1', 'AI M1', 'AI M1'],
   ['SI8', 'Si8_CrashMarket', '崩盤市場', 'Crash Market'],
   ['TEST', 'Test', '測試場', 'Test Build'],
 ];

@@ -1,0 +1,83 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "Music",
+    "deps": [],
+    "uuids": [
+        "4bc139b3-960f-4e58-b67f-803917b03590",
+        "61b1d0aa-2e8e-4d19-866c-f9822be2612c",
+        "910883ba-935f-427d-bfb1-7a9c7e50e27e",
+        "9997f056-dd04-4433-968a-df50f2eff831",
+        "c91e93ef-5b9a-4d04-89b8-ffd6422ff7b1",
+        "f0a8b864-3021-461e-a2e8-e06c3e1133af"
+    ],
+    "paths": {
+        "61b1d0aa-2e8e-4d19-866c-f9822be2612c": [
+            "btn_amount",
+            "cc.AudioClip",
+            1
+        ],
+        "4bc139b3-960f-4e58-b67f-803917b03590": [
+            "btn_bet",
+            "cc.AudioClip",
+            1
+        ],
+        "910883ba-935f-427d-bfb1-7a9c7e50e27e": [
+            "btn_click",
+            "cc.AudioClip",
+            1
+        ],
+        "c91e93ef-5b9a-4d04-89b8-ffd6422ff7b1": [
+            "result_big2",
+            "cc.AudioClip",
+            1
+        ],
+        "9997f056-dd04-4433-968a-df50f2eff831": [
+            "result_small",
+            "cc.AudioClip",
+            1
+        ],
+        "f0a8b864-3021-461e-a2e8-e06c3e1133af": [
+            "warning",
+            "cc.AudioClip",
+            1
+        ]
+    },
+    "scenes": {},
+    "packs": {},
+    "versions": {
+        "import": [
+            "4bc139b3-960f-4e58-b67f-803917b03590",
+            "37b05",
+            "61b1d0aa-2e8e-4d19-866c-f9822be2612c",
+            "888a5",
+            "910883ba-935f-427d-bfb1-7a9c7e50e27e",
+            "a0977",
+            "9997f056-dd04-4433-968a-df50f2eff831",
+            "4d647",
+            "c91e93ef-5b9a-4d04-89b8-ffd6422ff7b1",
+            "c6ba9",
+            "f0a8b864-3021-461e-a2e8-e06c3e1133af",
+            "df0da"
+        ],
+        "native": [
+            "4bc139b3-960f-4e58-b67f-803917b03590",
+            "56ec1",
+            "61b1d0aa-2e8e-4d19-866c-f9822be2612c",
+            "dc8dd",
+            "910883ba-935f-427d-bfb1-7a9c7e50e27e",
+            "15d36",
+            "9997f056-dd04-4433-968a-df50f2eff831",
+            "1a908",
+            "c91e93ef-5b9a-4d04-89b8-ffd6422ff7b1",
+            "69352",
+            "f0a8b864-3021-461e-a2e8-e06c3e1133af",
+            "f9e94"
+        ]
+    },
+    "redirect": [],
+    "debug": true,
+    "extensionMap": {},
+    "hasPreloadScript": true,
+    "dependencyRelationships": {}
+}

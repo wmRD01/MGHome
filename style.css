@@ -4,7 +4,7 @@
   --ink: #25372c;
   --muted: #7c8276;
   --line: #dbded3;
-  --sticky-height: 136px;
+  --sticky-height: 188px;
   font-family: "Segoe UI", "Microsoft JhengHei UI", "Microsoft JhengHei", sans-serif;
   font-synthesis: none;
 }
@@ -32,6 +32,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #8caa56; outline-offs
 .service-status.is-ready i { background: #749643; box-shadow: 0 0 0 3px #839f4c15; }
 .service-status.is-offline { border-color: #e4d4c6; color: #99785e; }
 .service-status.is-offline i { background: #bd8f69; }
+.type-filter { display: flex; align-items: center; gap: 12px; height: 46px; }
+.type-filter-label { font-size: 11px; color: #6e7769; letter-spacing: .4px; }
+.type-filter select { appearance: none; min-width: 132px; height: 30px; padding: 0 32px 0 12px; border: 1px solid #d7ddce; border-radius: 6px; background-color: #fff; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 8 5 5 5-5' fill='none' stroke='%23566d4d' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 10px center; background-size: 14px; color: var(--ink); font: inherit; font-size: 12px; cursor: pointer; }
+.type-filter select:hover { border-color: #a6b58f; background-color: #f7f8f2; }
 .game-nav { display: flex; align-items: center; gap: 13px; height: 62px; }
 .game-tabs { display: flex; flex: 1; min-width: 0; gap: 7px; align-items: center; height: 100%; overflow-x: auto; scrollbar-width: none; cursor: grab; touch-action: pan-x; overscroll-behavior-x: contain; user-select: none; }
 .game-tabs::-webkit-scrollbar { display: none; }
@@ -152,6 +156,9 @@ footer > span:last-child { color: #7f8a70; letter-spacing: 2px; }
   .brand-icon { width: 32px; height: 32px; border-radius: 9px; }
   .header-label { display: none; }
   .service-status { font-size: 9px; padding: 7px 9px; gap: 7px; }
+  .type-filter { height: 42px; gap: 8px; }
+  .type-filter-label { font-size: 10px; }
+  .type-filter select { min-width: 112px; height: 28px; font-size: 11px; }
   .game-nav { height: 56px; gap: 8px; }
   .nav-arrow { flex-basis: 25px; height: 25px; }
   .game-tabs { gap: 5px; }

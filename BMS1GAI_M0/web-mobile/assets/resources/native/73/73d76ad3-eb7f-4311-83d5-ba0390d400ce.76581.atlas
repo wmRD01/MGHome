@@ -1,0 +1,26 @@
+MatsuriCast.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+oni
+  rotate: false
+  xy: 6, 6
+  size: 446, 496
+  orig: 446, 496
+  offset: 0, 0
+  index: -1
+fox
+  rotate: false
+  xy: 518, 6
+  size: 460, 496
+  orig: 460, 496
+  offset: 0, 0
+  index: -1
+footShadow
+  rotate: false
+  xy: 464, 462
+  size: 48, 32
+  orig: 48, 32
+  offset: 0, 0
+  index: -1

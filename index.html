@@ -21,6 +21,14 @@
       </a>
       <div class="header-right"><span class="header-label">我的遊戲庫</span><span class="service-status" id="service-status" role="status"><i aria-hidden="true"></i><span id="service-label">正在載入</span></span></div>
     </div>
+    <div class="type-filter content-width">
+      <label class="type-filter-label" for="game-type-filter">遊戲類型</label>
+      <select id="game-type-filter">
+        <option value="all">全部</option>
+        <option value="misi">Mi/Si</option>
+        <option value="ai">AI</option>
+      </select>
+    </div>
     <nav class="game-nav content-width" aria-label="遊戲入口頁簽">
       <button class="nav-arrow" id="tabs-prev" type="button" aria-label="向左捲動遊戲頁簽" disabled><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 5-5 5 5 5"/></svg></button>
       <div class="game-tabs" id="game-tabs" aria-label="拖曳或點選遊戲頁簽"><span class="tabs-placeholder">正在載入遊戲頁簽…</span></div>
@@ -34,7 +42,7 @@
         <div class="library-count"><span id="game-count">—</span><div>款遊戲<br><strong>等你探索</strong></div></div>
       </section>
       <div class="notice" id="notice" role="status" hidden><span id="notice-message"></span><button id="retry-button" type="button">重新載入 <span aria-hidden="true">↻</span></button></div>
-      <div class="section-label"><h2 id="library-title">遊戲大廳</h2><span>全部遊戲 <span class="label-number" id="library-count">—</span><span class="section-divider">/</span>拖曳頁簽，探索更多</span></div>
+      <div class="section-label"><h2 id="library-title">遊戲大廳</h2><span><span id="library-filter-label">全部遊戲</span> <span class="label-number" id="library-count">—</span><span class="section-divider">/</span>拖曳頁簽，探索更多</span></div>
       <div id="game-library" class="game-library" aria-labelledby="library-title" aria-busy="true" tabindex="-1"><div class="library-loading" id="library-loading" role="status"><span class="loading-dot"></span>正在整理你的遊戲庫…</div></div>
       <noscript><p class="notice">請啟用瀏覽器的 JavaScript，載入遊戲入口。</p></noscript>
       <div class="below-library"><span>選好遊戲，就讓冒險開始。</span><a href="#page-title" id="back-to-top">回到最上方 <span aria-hidden="true">↑</span></a></div>

@@ -1,0 +1,732 @@
+MatsuriClash_1.png
+size: 2047,2046
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Tie_04
+  rotate: false
+  xy: 2, 2
+  size: 480, 186
+  orig: 480, 186
+  offset: 0, 0
+  index: -1
+Tie_05
+  rotate: false
+  xy: 486, 2
+  size: 480, 186
+  orig: 480, 186
+  offset: 0, 0
+  index: -1
+Tie_03
+  rotate: false
+  xy: 970, 2
+  size: 480, 185
+  orig: 480, 185
+  offset: 0, 0
+  index: -1
+Tie_02
+  rotate: false
+  xy: 1454, 2
+  size: 480, 179
+  orig: 480, 179
+  offset: 0, 0
+  index: -1
+FoxWin_12
+  rotate: false
+  xy: 1454, 185
+  size: 480, 172
+  orig: 480, 172
+  offset: 0, 0
+  index: -1
+FoxWin_17
+  rotate: false
+  xy: 970, 191
+  size: 480, 171
+  orig: 480, 171
+  offset: 0, 0
+  index: -1
+FoxWin_16
+  rotate: false
+  xy: 1454, 361
+  size: 480, 170
+  orig: 480, 170
+  offset: 0, 0
+  index: -1
+FoxWin_18
+  rotate: false
+  xy: 2, 192
+  size: 480, 170
+  orig: 480, 170
+  offset: 0, 0
+  index: -1
+FoxWin_19
+  rotate: false
+  xy: 486, 192
+  size: 480, 169
+  orig: 480, 169
+  offset: 0, 0
+  index: -1
+FoxWin_15
+  rotate: false
+  xy: 486, 365
+  size: 480, 168
+  orig: 480, 168
+  offset: 0, 0
+  index: -1
+FoxWin_13
+  rotate: false
+  xy: 2, 366
+  size: 480, 167
+  orig: 480, 167
+  offset: 0, 0
+  index: -1
+FoxWin_14
+  rotate: false
+  xy: 970, 366
+  size: 480, 167
+  orig: 480, 167
+  offset: 0, 0
+  index: -1
+FoxWin_20
+  rotate: false
+  xy: 1454, 535
+  size: 480, 165
+  orig: 480, 165
+  offset: 0, 0
+  index: -1
+FoxWin_21
+  rotate: false
+  xy: 2, 537
+  size: 480, 161
+  orig: 480, 161
+  offset: 0, 0
+  index: -1
+FoxWin_22
+  rotate: false
+  xy: 486, 537
+  size: 480, 154
+  orig: 480, 154
+  offset: 0, 0
+  index: -1
+FoxWin_23
+  rotate: false
+  xy: 970, 537
+  size: 480, 154
+  orig: 480, 154
+  offset: 0, 0
+  index: -1
+FoxWin_24
+  rotate: false
+  xy: 486, 695
+  size: 480, 154
+  orig: 480, 154
+  offset: 0, 0
+  index: -1
+FoxWin_25
+  rotate: false
+  xy: 2, 702
+  size: 480, 153
+  orig: 480, 153
+  offset: 0, 0
+  index: -1
+FoxWin_26
+  rotate: false
+  xy: 970, 695
+  size: 480, 147
+  orig: 480, 147
+  offset: 0, 0
+  index: -1
+FoxWin_27
+  rotate: false
+  xy: 1454, 704
+  size: 480, 142
+  orig: 480, 142
+  offset: 0, 0
+  index: -1
+FoxWin_28
+  rotate: false
+  xy: 970, 846
+  size: 480, 137
+  orig: 480, 137
+  offset: 0, 0
+  index: -1
+FoxWin_29
+  rotate: false
+  xy: 486, 853
+  size: 480, 129
+  orig: 480, 129
+  offset: 0, 0
+  index: -1
+FoxWin_30
+  rotate: false
+  xy: 2, 859
+  size: 480, 123
+  orig: 480, 123
+  offset: 0, 0
+  index: -1
+FoxWin_31
+  rotate: false
+  xy: 1454, 850
+  size: 480, 118
+  orig: 480, 118
+  offset: 0, 0
+  index: -1
+FoxWin_32
+  rotate: false
+  xy: 1454, 972
+  size: 480, 113
+  orig: 480, 113
+  offset: 0, 0
+  index: -1
+FoxWin_33
+  rotate: false
+  xy: 2, 986
+  size: 480, 105
+  orig: 480, 105
+  offset: 0, 0
+  index: -1
+FoxWin_34
+  rotate: false
+  xy: 486, 986
+  size: 480, 91
+  orig: 480, 91
+  offset: 0, 0
+  index: -1
+Tie_06
+  rotate: false
+  xy: 970, 987
+  size: 478, 186
+  orig: 478, 186
+  offset: 0, 0
+  index: -1
+FoxWin_11
+  rotate: false
+  xy: 486, 1081
+  size: 473, 169
+  orig: 473, 169
+  offset: 0, 0
+  index: -1
+Tie_07
+  rotate: false
+  xy: 2, 1095
+  size: 458, 186
+  orig: 458, 186
+  offset: 0, 0
+  index: -1
+FoxWin_10
+  rotate: false
+  xy: 1452, 1089
+  size: 457, 162
+  orig: 457, 162
+  offset: 0, 0
+  index: -1
+Tie_09
+  rotate: false
+  xy: 963, 1177
+  size: 452, 199
+  orig: 452, 199
+  offset: 0, 0
+  index: -1
+Tie_08
+  rotate: false
+  xy: 464, 1254
+  size: 446, 193
+  orig: 446, 193
+  offset: 0, 0
+  index: -1
+Tie_01
+  rotate: false
+  xy: 2, 1285
+  size: 442, 55
+  orig: 442, 55
+  offset: 0, 0
+  index: -1
+Tie_11
+  rotate: false
+  xy: 2, 1344
+  size: 440, 205
+  orig: 440, 205
+  offset: 0, 0
+  index: -1
+Tie_10
+  rotate: false
+  xy: 1419, 1255
+  size: 439, 205
+  orig: 439, 205
+  offset: 0, 0
+  index: -1
+Tie_13
+  rotate: false
+  xy: 914, 1380
+  size: 438, 207
+  orig: 438, 207
+  offset: 0, 0
+  index: -1
+Tie_12
+  rotate: false
+  xy: 446, 1451
+  size: 437, 210
+  orig: 437, 210
+  offset: 0, 0
+  index: -1
+Tie_14
+  rotate: false
+  xy: 2, 1553
+  size: 423, 209
+  orig: 423, 209
+  offset: 0, 0
+  index: -1
+FoxWin_09
+  rotate: false
+  xy: 2, 1766
+  size: 421, 159
+  orig: 421, 159
+  offset: 0, 0
+  index: -1
+Tie_16
+  rotate: false
+  xy: 427, 1766
+  size: 392, 225
+  orig: 392, 225
+  offset: 0, 0
+  index: -1
+Tie_15
+  rotate: false
+  xy: 823, 1665
+  size: 392, 217
+  orig: 392, 217
+  offset: 0, 0
+  index: -1
+Tie_17
+  rotate: false
+  xy: 1219, 1591
+  size: 391, 234
+  orig: 391, 234
+  offset: 0, 0
+  index: -1
+OniWin_12
+  rotate: false
+  xy: 1614, 1464
+  size: 388, 219
+  orig: 388, 219
+  offset: 0, 0
+  index: -1
+OniWin_11
+  rotate: false
+  xy: 1219, 1829
+  size: 386, 215
+  orig: 386, 215
+  offset: 0, 0
+  index: -1
+OniWin_10
+  rotate: false
+  xy: 1609, 1829
+  size: 385, 209
+  orig: 385, 209
+  offset: 0, 0
+  index: -1
+FoxWin_08
+  rotate: false
+  xy: 823, 1886
+  size: 382, 153
+  orig: 382, 153
+  offset: 0, 0
+  index: -1
+FoxWin_35
+  rotate: false
+  xy: 429, 1665
+  size: 373, 24
+  orig: 373, 24
+  offset: 0, 0
+  index: -1
+OniWin_23
+  rotate: false
+  xy: 1862, 1255
+  size: 176, 204
+  orig: 176, 204
+  offset: 0, 0
+  index: -1
+Tie_34
+  rotate: false
+  xy: 1356, 1464
+  size: 198, 120
+  orig: 198, 120
+  offset: 0, 0
+  index: -1
+OniWin_30
+  rotate: false
+  xy: 1938, 2
+  size: 97, 177
+  orig: 97, 177
+  offset: 0, 0
+  index: -1
+OniWin_29
+  rotate: false
+  xy: 1913, 1089
+  size: 102, 159
+  orig: 102, 159
+  offset: 0, 0
+  index: -1
+Tie_35
+  rotate: false
+  xy: 2, 1929
+  size: 142, 113
+  orig: 142, 113
+  offset: 0, 0
+  index: -1
+OniWin_01
+  rotate: false
+  xy: 2006, 1463
+  size: 39, 50
+  orig: 39, 50
+  offset: 0, 0
+  index: -1
+
+MatsuriClash_2.png
+size: 2048,1395
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+OniWin_13
+  rotate: false
+  xy: 2, 2
+  size: 384, 229
+  orig: 384, 229
+  offset: 0, 0
+  index: -1
+Tie_18
+  rotate: false
+  xy: 390, 2
+  size: 379, 242
+  orig: 379, 242
+  offset: 0, 0
+  index: -1
+OniWin_14
+  rotate: false
+  xy: 2, 235
+  size: 373, 241
+  orig: 373, 241
+  offset: 0, 0
+  index: -1
+Tie_19
+  rotate: false
+  xy: 773, 2
+  size: 368, 249
+  orig: 368, 249
+  offset: 0, 0
+  index: -1
+Tie_20
+  rotate: false
+  xy: 379, 248
+  size: 358, 249
+  orig: 358, 249
+  offset: 0, 0
+  index: -1
+Tie_23
+  rotate: false
+  xy: 2, 480
+  size: 354, 230
+  orig: 354, 230
+  offset: 0, 0
+  index: -1
+OniWin_09
+  rotate: false
+  xy: 1145, 2
+  size: 354, 202
+  orig: 354, 202
+  offset: 0, 0
+  index: -1
+OniWin_15
+  rotate: false
+  xy: 1503, 2
+  size: 352, 250
+  orig: 352, 250
+  offset: 0, 0
+  index: -1
+Tie_22
+  rotate: false
+  xy: 1145, 208
+  size: 345, 229
+  orig: 345, 229
+  offset: 0, 0
+  index: -1
+Tie_21
+  rotate: false
+  xy: 741, 255
+  size: 336, 232
+  orig: 336, 232
+  offset: 0, 0
+  index: -1
+FoxWin_07
+  rotate: false
+  xy: 1494, 256
+  size: 333, 142
+  orig: 333, 142
+  offset: 0, 0
+  index: -1
+OniWin_08
+  rotate: false
+  xy: 1494, 402
+  size: 328, 189
+  orig: 328, 189
+  offset: 0, 0
+  index: -1
+OniWin_16
+  rotate: false
+  xy: 1081, 441
+  size: 324, 253
+  orig: 324, 253
+  offset: 0, 0
+  index: -1
+OniWin_07
+  rotate: false
+  xy: 741, 491
+  size: 310, 186
+  orig: 310, 186
+  offset: 0, 0
+  index: -1
+OniWin_17
+  rotate: false
+  xy: 360, 501
+  size: 305, 257
+  orig: 305, 257
+  offset: 0, 0
+  index: -1
+OniWin_06
+  rotate: false
+  xy: 2, 714
+  size: 287, 186
+  orig: 287, 186
+  offset: 0, 0
+  index: -1
+OniWin_19
+  rotate: false
+  xy: 669, 681
+  size: 284, 222
+  orig: 284, 222
+  offset: 0, 0
+  index: -1
+OniWin_18
+  rotate: false
+  xy: 293, 762
+  size: 282, 240
+  orig: 282, 240
+  offset: 0, 0
+  index: -1
+FoxWin_06
+  rotate: false
+  xy: 2, 904
+  size: 275, 120
+  orig: 275, 120
+  offset: 0, 0
+  index: -1
+OniWin_05
+  rotate: false
+  xy: 1409, 595
+  size: 263, 186
+  orig: 263, 186
+  offset: 0, 0
+  index: -1
+OniWin_20
+  rotate: false
+  xy: 1676, 595
+  size: 251, 220
+  orig: 251, 220
+  offset: 0, 0
+  index: -1
+Tie_25
+  rotate: false
+  xy: 957, 698
+  size: 237, 192
+  orig: 237, 192
+  offset: 0, 0
+  index: -1
+Tie_24
+  rotate: false
+  xy: 1198, 785
+  size: 236, 188
+  orig: 236, 188
+  offset: 0, 0
+  index: -1
+OniWin_04
+  rotate: false
+  xy: 1438, 785
+  size: 234, 186
+  orig: 234, 186
+  offset: 0, 0
+  index: -1
+Tie_30
+  rotate: false
+  xy: 957, 894
+  size: 232, 140
+  orig: 232, 140
+  offset: 0, 0
+  index: -1
+Tie_26
+  rotate: false
+  xy: 1676, 819
+  size: 231, 194
+  orig: 231, 194
+  offset: 0, 0
+  index: -1
+Tie_32
+  rotate: false
+  xy: 1438, 975
+  size: 229, 125
+  orig: 229, 125
+  offset: 0, 0
+  index: -1
+Tie_31
+  rotate: false
+  xy: 1193, 977
+  size: 229, 124
+  orig: 229, 124
+  offset: 0, 0
+  index: -1
+Tie_29
+  rotate: false
+  xy: 579, 907
+  size: 223, 146
+  orig: 223, 146
+  offset: 0, 0
+  index: -1
+Tie_33
+  rotate: false
+  xy: 1826, 402
+  size: 219, 118
+  orig: 219, 118
+  offset: 0, 0
+  index: -1
+FoxWin_05
+  rotate: false
+  xy: 1831, 256
+  size: 215, 93
+  orig: 215, 93
+  offset: 0, 0
+  index: -1
+OniWin_21
+  rotate: false
+  xy: 281, 1006
+  size: 213, 204
+  orig: 213, 204
+  offset: 0, 0
+  index: -1
+Tie_28
+  rotate: false
+  xy: 2, 1028
+  size: 211, 158
+  orig: 211, 158
+  offset: 0, 0
+  index: -1
+OniWin_22
+  rotate: false
+  xy: 2, 1190
+  size: 195, 203
+  orig: 195, 203
+  offset: 0, 0
+  index: -1
+OniWin_25
+  rotate: false
+  xy: 1859, 2
+  size: 149, 203
+  orig: 149, 203
+  offset: 0, 0
+  index: -1
+OniWin_24
+  rotate: false
+  xy: 1671, 1017
+  size: 166, 199
+  orig: 166, 199
+  offset: 0, 0
+  index: -1
+Tie_27
+  rotate: false
+  xy: 1841, 1017
+  size: 195, 167
+  orig: 195, 167
+  offset: 0, 0
+  index: -1
+OniWin_26
+  rotate: false
+  xy: 806, 907
+  size: 141, 188
+  orig: 141, 188
+  offset: 0, 0
+  index: -1
+OniWin_27
+  rotate: false
+  xy: 1911, 819
+  size: 127, 186
+  orig: 127, 186
+  offset: 0, 0
+  index: -1
+OniWin_03
+  rotate: false
+  xy: 1841, 1188
+  size: 181, 185
+  orig: 181, 185
+  offset: 0, 0
+  index: -1
+OniWin_02
+  rotate: false
+  xy: 951, 1038
+  size: 156, 180
+  orig: 156, 180
+  offset: 0, 0
+  index: -1
+OniWin_28
+  rotate: false
+  xy: 1426, 1104
+  size: 117, 179
+  orig: 117, 179
+  offset: 0, 0
+  index: -1
+FoxWin_04
+  rotate: false
+  xy: 1826, 524
+  size: 158, 65
+  orig: 158, 65
+  offset: 0, 0
+  index: -1
+OniWin_32
+  rotate: false
+  xy: 1409, 441
+  size: 62, 149
+  orig: 62, 149
+  offset: 0, 0
+  index: -1
+OniWin_31
+  rotate: false
+  xy: 201, 1190
+  size: 76, 147
+  orig: 76, 147
+  offset: 0, 0
+  index: -1
+FoxWin_03
+  rotate: false
+  xy: 1831, 353
+  size: 111, 44
+  orig: 111, 44
+  offset: 0, 0
+  index: -1
+FoxWin_02
+  rotate: false
+  xy: 579, 762
+  size: 79, 29
+  orig: 79, 29
+  offset: 0, 0
+  index: -1
+FoxWin_01
+  rotate: false
+  xy: 498, 1006
+  size: 69, 21
+  orig: 69, 21
+  offset: 0, 0
+  index: -1
+OniWin_33
+  rotate: false
+  xy: 1494, 208
+  size: 5, 4
+  orig: 5, 4
+  offset: 0, 0
+  index: -1
