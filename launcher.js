@@ -127,6 +127,69 @@ const GAME_DETAILS = {
         description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
         theme: 'emerald',
     },
+    AI_M3: {
+        title: ['AI', 'M3'],
+        english: 'AI M3',
+        tab: 'M3',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M4: {
+        title: ['AI', 'M4'],
+        english: 'AI M4',
+        tab: 'M4',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M5: {
+        title: ['AI', 'M5'],
+        english: 'AI M5',
+        tab: 'M5',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M6: {
+        title: ['AI', 'M6'],
+        english: 'AI M6',
+        tab: 'M6',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M7: {
+        title: ['AI', 'M7'],
+        english: 'AI M7',
+        tab: 'M7',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M8: {
+        title: ['AI', 'M8'],
+        english: 'AI M8',
+        tab: 'M8',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
+    AI_M9: {
+        title: ['AI', 'M9'],
+        english: 'AI M9',
+        tab: 'M9',
+        genre: '遊戲入口',
+        eyebrow: 'A NEW ADVENTURE',
+        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        theme: 'emerald',
+    },
     SI8: {
         title: ['MZA', '風暴'],
         english: 'Crash Market',
@@ -192,10 +255,13 @@ function serviceState(state, message = '') {
 }
 
 function updateAvailability(entry, available, unavailableLabel = '尚未建置') {
+    const label = available ? '開始遊戲' : entry.game?.comingSoon === true && unavailableLabel === '尚未建置' ? '敬請期待' : unavailableLabel;
+    const described = (entry.button.getAttribute('aria-label') || '').replace(/^[^：]*：/, '');
     entry.button.classList.toggle('is-disabled', !available);
     entry.button.setAttribute('aria-disabled', String(!available));
-    entry.button.querySelector('.launch-label').textContent = available ? '開始遊戲' : unavailableLabel;
-    entry.card.querySelector('.availability-tag').textContent = available ? '可以開啟' : unavailableLabel;
+    entry.button.setAttribute('aria-label', `${label}：${described || entry.game.id}`);
+    entry.button.querySelector('.launch-label').textContent = label;
+    entry.card.querySelector('.availability-tag').textContent = available ? '可以開啟' : label;
 }
 
 function validGame(game) {

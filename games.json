@@ -96,6 +96,68 @@
       "available": true
     },
     {
+      "id": "AI_M3",
+      "name": "AI M3",
+      "subtitle": "AI M3",
+      "folder": "BMS1GAI_M3",
+      "url": "./BMS1GAI_M3/web-mobile/index.html",
+      "available": true
+    },
+    {
+      "id": "AI_M4",
+      "name": "AI M4",
+      "subtitle": "AI M4",
+      "folder": "BMS1GAI_M4",
+      "url": "./BMS1GAI_M4/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
+    },
+    {
+      "id": "AI_M5",
+      "name": "AI M5",
+      "subtitle": "AI M5",
+      "folder": "BMS1GAI_M5",
+      "url": "./BMS1GAI_M5/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
+    },
+    {
+      "id": "AI_M6",
+      "name": "AI M6",
+      "subtitle": "AI M6",
+      "folder": "BMS1GAI_M6",
+      "url": "./BMS1GAI_M6/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
+    },
+    {
+      "id": "AI_M7",
+      "name": "AI M7",
+      "subtitle": "AI M7",
+      "folder": "BMS1GAI_M7",
+      "url": "./BMS1GAI_M7/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
+    },
+    {
+      "id": "AI_M8",
+      "name": "AI M8",
+      "subtitle": "AI M8",
+      "folder": "BMS1GAI_M8",
+      "url": "./BMS1GAI_M8/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
+    },
+    {
+      "id": "AI_M9",
+      "name": "AI M9",
+      "subtitle": "AI M9",
+      "folder": "BMS1GAI_M9",
+      "url": "./BMS1GAI_M9/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
+    },
+    {
       "id": "SI8",
       "name": "崩盤市場",
       "subtitle": "Crash Market",

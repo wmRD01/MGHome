@@ -27,6 +27,13 @@ const KNOWN_GAMES = [
   ['AI_M0', 'BMS1GAI_M0', 'AI M0', 'AI M0'],
   ['AI_M1', 'BMS1GAI_M1', 'AI M1', 'AI M1'],
   ['AI_M2', 'BMS1GAI_M2', 'AI M2', 'AI M2'],
+  ['AI_M3', 'BMS1GAI_M3', 'AI M3', 'AI M3'],
+  ['AI_M4', 'BMS1GAI_M4', 'AI M4', 'AI M4'],
+  ['AI_M5', 'BMS1GAI_M5', 'AI M5', 'AI M5'],
+  ['AI_M6', 'BMS1GAI_M6', 'AI M6', 'AI M6'],
+  ['AI_M7', 'BMS1GAI_M7', 'AI M7', 'AI M7'],
+  ['AI_M8', 'BMS1GAI_M8', 'AI M8', 'AI M8'],
+  ['AI_M9', 'BMS1GAI_M9', 'AI M9', 'AI M9'],
   ['SI8', 'Si8_CrashMarket', '崩盤市場', 'Crash Market'],
   ['TEST', 'Test', '測試場', 'Test Build'],
 ];
@@ -174,6 +181,20 @@ async function scanGames(buildRoot, { relativeUrls = false } = {}) {
       order: known ? known.order : KNOWN_GAMES.length,
     });
   }
+  const presentIds = new Set(games.map(game => game.id));
+  KNOWN_GAMES.forEach(([id, folder, name, subtitle], order) => {
+    if (presentIds.has(id) || !/^AI_M\d+$/.test(id)) return;
+    games.push({
+      id,
+      name,
+      subtitle,
+      folder,
+      url: `${relativeUrls ? '.' : ''}/${encodeURIComponent(folder)}/web-mobile/index.html`,
+      available: false,
+      comingSoon: true,
+      order,
+    });
+  });
   games.sort((left, right) => left.order - right.order || left.folder.localeCompare(right.folder, 'en'));
   return games.map(({ order, ...game }) => game);
 }

@@ -1,0 +1,209 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "resources",
+    "deps": [],
+    "uuids": [
+        "0127abbc0",
+        "027dcbc57",
+        "027ebe929",
+        "09a16450-7bdc-4b25-86e9-635978ce8ead",
+        "09ecc6b31",
+        "0a4ab2b3f",
+        "0ae9264c9",
+        "0d3e135b4",
+        "0fc6cca80",
+        "10d6c257-c514-44ec-a426-902c2c6eac3a@f9941",
+        "12f26512-3010-4ac3-8224-6441ec316f81",
+        "1471a118-6caa-4aad-842b-1943182959df@f9941",
+        "1fc6cca80",
+        "1fc6cca80@6c48a",
+        "20a247e9-843b-47c9-9512-10ae2db097c1@f9941",
+        "2debef83-9a62-42fb-ae89-dbc17daad6f3@f9941",
+        "396e372b-dcd5-49b2-a4ca-f503defca88a@f9941",
+        "3b601ff6-707c-44c2-bd49-b08750c2f813",
+        "3e4073a3-fa9e-44f5-86b5-54d994fabade@f9941",
+        "57dbbd18-9b9c-4671-98cd-fc2557fcfb5b@f9941",
+        "61fbdd73-b44b-480b-ae90-aa0e5e1a7a62@f9941",
+        "683bf037-e56e-4862-9244-2ce2ec7a23e2",
+        "68981094-d5a3-496f-a93a-5e37fe327615",
+        "7731885a-6fef-434a-8b51-404cd9dd60d8@f9941",
+        "7a7e8ac5-2519-42e7-a015-3b4a23178477",
+        "7a98de60-a214-4078-84c0-5b036b2a6de8",
+        "7a98de60-a214-4078-84c0-5b036b2a6de8@6c48a",
+        "7a98de60-a214-4078-84c0-5b036b2a6de8@f9941",
+        "7ace6f39-43ef-494c-a869-925153028b5e",
+        "8102031e-6fad-47a8-ad80-0143e8a81f2f",
+        "8392e8bc-adf0-45cf-90d7-55f9fad58a6c",
+        "83d14e52-e70a-40ea-9bf7-77a63fe327af@f9941",
+        "8f961ded-5f26-4c37-bf72-dcb5e0f687a6",
+        "93eef251-ea72-479b-be10-faf724d7cd93@f9941",
+        "9922d9be-cf27-4050-acbb-039d4e6c6b99@f9941",
+        "9b0be19c-fff9-4ec2-8aa9-3d1fe1e22900@f9941",
+        "a19d7463-4f47-4c8f-a598-5decdf8f11e8@f9941",
+        "a49e1747-1ccb-4be4-a7bb-f37caa2d0526@f9941",
+        "b415c018-5812-47ab-a9fa-df9c25912210@f9941",
+        "b78004fc-4bfe-4ea0-8877-8069d540a4f2@f9941",
+        "bb8c6610-25b2-4143-8bf5-9396df5f7dce",
+        "bbbf2a35-c7c5-4c85-bfbe-cc95ffb4e8f6@f9941",
+        "c479b328-3518-4b90-88c4-ee1e905371c6",
+        "cbbe7849-8396-446b-acae-c3b1cbaf0a99",
+        "cbbe7849-8396-446b-acae-c3b1cbaf0a99@6c48a",
+        "cbbe7849-8396-446b-acae-c3b1cbaf0a99@f9941",
+        "deb3f1bd-f0da-4634-b3fb-d399a4d3e30c@f9941",
+        "e04edc83-b710-48b1-ab1b-efc68d7f1ff7@f9941",
+        "e4e47622-d28e-4933-87dd-7bdd0c4debb1",
+        "e77ae8f8-d187-48d3-b249-818efcc96cd2",
+        "e8ea6a06-401d-485e-a68e-953a69f064b7",
+        "f26ff10f-58e2-4b68-ad13-2da8c1e28af8@f9941",
+        "f4ad5ed3-354d-45ca-9aa5-845d47861670",
+        "f762cd23-eb6f-45a7-a8ba-0dc890bbd6fb@f9941",
+        "fc1b55a9-d857-46d0-ae12-ea7fc2c5f1b5",
+        "fea23152-2986-43d5-8e06-e345eb447273",
+        "fea23152-2986-43d5-8e06-e345eb447273@6c48a",
+        "fea23152-2986-43d5-8e06-e345eb447273@f9941"
+    ],
+    "paths": {
+        "8392e8bc-adf0-45cf-90d7-55f9fad58a6c": [
+            "BottomPanelPrefab/PanelBottomBG",
+            "cc.Prefab",
+            1
+        ],
+        "bb8c6610-25b2-4143-8bf5-9396df5f7dce": [
+            "PanelPrefab/PanelBetSelet",
+            "cc.Prefab",
+            1
+        ],
+        "8102031e-6fad-47a8-ad80-0143e8a81f2f": [
+            "PanelPrefab/PanelBG",
+            "cc.Prefab",
+            1
+        ],
+        "09a16450-7bdc-4b25-86e9-635978ce8ead": [
+            "PanelPrefab/PanelBonus",
+            "cc.Prefab",
+            1
+        ],
+        "e4e47622-d28e-4933-87dd-7bdd0c4debb1": [
+            "PanelPrefab/PanelGameShow",
+            "cc.Prefab",
+            1
+        ],
+        "7ace6f39-43ef-494c-a869-925153028b5e": [
+            "PanelPrefab/PanelVersion",
+            "cc.Prefab",
+            1
+        ]
+    },
+    "scenes": {},
+    "packs": {
+        "0d3e135b4": [
+            "1fc6cca80@6c48a",
+            "7a98de60-a214-4078-84c0-5b036b2a6de8@6c48a",
+            "cbbe7849-8396-446b-acae-c3b1cbaf0a99@6c48a",
+            "fea23152-2986-43d5-8e06-e345eb447273@6c48a"
+        ],
+        "027ebe929": [
+            "12f26512-3010-4ac3-8224-6441ec316f81",
+            "683bf037-e56e-4862-9244-2ce2ec7a23e2"
+        ],
+        "09ecc6b31": [
+            "68981094-d5a3-496f-a93a-5e37fe327615",
+            "c479b328-3518-4b90-88c4-ee1e905371c6"
+        ],
+        "0ae9264c9": [
+            "7a7e8ac5-2519-42e7-a015-3b4a23178477",
+            "f4ad5ed3-354d-45ca-9aa5-845d47861670"
+        ],
+        "0a4ab2b3f": [
+            "8102031e-6fad-47a8-ad80-0143e8a81f2f",
+            "fea23152-2986-43d5-8e06-e345eb447273@f9941"
+        ],
+        "0127abbc0": [
+            "7a98de60-a214-4078-84c0-5b036b2a6de8@f9941",
+            "8392e8bc-adf0-45cf-90d7-55f9fad58a6c",
+            "8f961ded-5f26-4c37-bf72-dcb5e0f687a6",
+            "cbbe7849-8396-446b-acae-c3b1cbaf0a99@f9941",
+            "e77ae8f8-d187-48d3-b249-818efcc96cd2",
+            "fc1b55a9-d857-46d0-ae12-ea7fc2c5f1b5"
+        ],
+        "027dcbc57": [
+            "3b601ff6-707c-44c2-bd49-b08750c2f813",
+            "e4e47622-d28e-4933-87dd-7bdd0c4debb1",
+            "e8ea6a06-401d-485e-a68e-953a69f064b7"
+        ],
+        "0fc6cca80": [
+            "10d6c257-c514-44ec-a426-902c2c6eac3a@f9941",
+            "1471a118-6caa-4aad-842b-1943182959df@f9941",
+            "20a247e9-843b-47c9-9512-10ae2db097c1@f9941",
+            "2debef83-9a62-42fb-ae89-dbc17daad6f3@f9941",
+            "396e372b-dcd5-49b2-a4ca-f503defca88a@f9941",
+            "3e4073a3-fa9e-44f5-86b5-54d994fabade@f9941",
+            "57dbbd18-9b9c-4671-98cd-fc2557fcfb5b@f9941",
+            "61fbdd73-b44b-480b-ae90-aa0e5e1a7a62@f9941",
+            "7731885a-6fef-434a-8b51-404cd9dd60d8@f9941",
+            "83d14e52-e70a-40ea-9bf7-77a63fe327af@f9941",
+            "93eef251-ea72-479b-be10-faf724d7cd93@f9941",
+            "9922d9be-cf27-4050-acbb-039d4e6c6b99@f9941",
+            "9b0be19c-fff9-4ec2-8aa9-3d1fe1e22900@f9941",
+            "a19d7463-4f47-4c8f-a598-5decdf8f11e8@f9941",
+            "a49e1747-1ccb-4be4-a7bb-f37caa2d0526@f9941",
+            "b415c018-5812-47ab-a9fa-df9c25912210@f9941",
+            "b78004fc-4bfe-4ea0-8877-8069d540a4f2@f9941",
+            "bbbf2a35-c7c5-4c85-bfbe-cc95ffb4e8f6@f9941",
+            "deb3f1bd-f0da-4634-b3fb-d399a4d3e30c@f9941",
+            "e04edc83-b710-48b1-ab1b-efc68d7f1ff7@f9941",
+            "f26ff10f-58e2-4b68-ad13-2da8c1e28af8@f9941",
+            "f762cd23-eb6f-45a7-a8ba-0dc890bbd6fb@f9941"
+        ]
+    },
+    "versions": {
+        "import": [
+            "0127abbc0",
+            "300a8",
+            "027dcbc57",
+            "e6571",
+            "027ebe929",
+            "ff6ba",
+            "09a16450-7bdc-4b25-86e9-635978ce8ead",
+            "b1504",
+            "09ecc6b31",
+            "d7a37",
+            "0a4ab2b3f",
+            "cbe91",
+            "0ae9264c9",
+            "e6bc9",
+            "0d3e135b4",
+            "7e748",
+            "0fc6cca80",
+            "23cf1",
+            "1fc6cca80",
+            "30dd4",
+            "7a98de60-a214-4078-84c0-5b036b2a6de8",
+            "a2533",
+            "7ace6f39-43ef-494c-a869-925153028b5e",
+            "362f9",
+            "bb8c6610-25b2-4143-8bf5-9396df5f7dce",
+            "48778",
+            "cbbe7849-8396-446b-acae-c3b1cbaf0a99",
+            "c16a8",
+            "fea23152-2986-43d5-8e06-e345eb447273",
+            "c16a8"
+        ],
+        "native": [
+            "1fc6cca80",
+            "8dd98",
+            "7a98de60-a214-4078-84c0-5b036b2a6de8",
+            "cea68",
+            "cbbe7849-8396-446b-acae-c3b1cbaf0a99",
+            "df017",
+            "fea23152-2986-43d5-8e06-e345eb447273",
+            "c8779"
+        ]
+    },
+    "redirect": [],
+    "debug": true,
+    "extensionMap": {},
+    "hasPreloadScript": true,
+    "dependencyRelationships": {}
+}
