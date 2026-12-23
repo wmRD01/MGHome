@@ -239,7 +239,30 @@ let scrollFrame = 0;
 let headerHeight = 140;
 let drag = null;
 let suppressClickUntil = 0;
-let typeFilter = 'all';
+let typeFilter = typeFilterFromUrl();
+typeFilterSelect.value = typeFilter;
+
+function typeFilterFromUrl() {
+    const type = new URLSearchParams(location.search).get('type')?.toLowerCase();
+    return Object.hasOwn(TYPE_FILTERS, type) ? type : 'all';
+}
+
+function gameFromHash() {
+    let hash;
+    try {
+        hash = decodeURIComponent(location.hash.slice(1));
+    } catch {
+        return;
+    }
+    if (!hash.startsWith('game-')) return;
+    const target = entries.get(hash.slice(5));
+    // 分享連結以遊戲類型為準，避免舊頁籤把其他類型的卡片帶回來。
+    if (target?.card.hidden) {
+        history.replaceState(history.state, '', location.pathname + location.search);
+        return;
+    }
+    return target;
+}
 
 function motion() {
     return reducedMotion.matches ? 'auto' : 'smooth';
@@ -382,14 +405,8 @@ function renderLibrary(games) {
     applyTypeFilter({ activate: false });
     requestAnimationFrame(() => {
         updateArrowButtons();
-        let hash;
-        try {
-            hash = decodeURIComponent(window.location.hash.slice(1));
-        } catch {
-            hash = '';
-        }
-        const target = Array.from(entries.values()).find((entry) => entry.card.id === hash);
-        if (target && !target.card.hidden)
+        const target = gameFromHash();
+        if (target)
             navigateTo(target.game.id, {
                 updateHash: false,
                 behavior: 'auto',
@@ -435,6 +452,7 @@ function applyTypeFilter({ activate = true } = {}) {
     if (!activate || !visible.length) return;
     if (!visible.some((entry) => entry.game.id === activeId))
         navigateTo(visible[0].game.id, {
+            updateHash: false,
             behavior: 'auto',
             focus: false,
         });
@@ -688,26 +706,31 @@ window.addEventListener(
 window.addEventListener('keydown', (event) => {
     if (['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', 'Home', 'End', ' '].includes(event.key)) navigationLock = null;
 });
+window.addEventListener('popstate', () => {
+    const next = typeFilterFromUrl();
+    if (next === typeFilter) return;
+    typeFilter = next;
+    typeFilterSelect.value = typeFilter;
+    navigationLock = null;
+    applyTypeFilter({ activate: false });
+    scheduleScrollPosition();
+});
 window.addEventListener('hashchange', () => {
-    let hash;
-    try {
-        hash = decodeURIComponent(location.hash.slice(1));
-    } catch {
-        return;
-    }
-    const target = Array.from(entries.values()).find((entry) => entry.card.id === hash);
+    const target = gameFromHash();
     if (!target) return;
-    if (target.card.hidden) {
-        typeFilter = 'all';
-        typeFilterSelect.value = 'all';
-        applyTypeFilter({ activate: false });
-    }
     navigateTo(target.game.id, {
         updateHash: false,
     });
 });
 typeFilterSelect.addEventListener('change', () => {
-    typeFilter = Object.hasOwn(TYPE_FILTERS, typeFilterSelect.value) ? typeFilterSelect.value : 'all';
+    const next = typeFilterSelect.value;
+    if (!Object.hasOwn(TYPE_FILTERS, next) || next === typeFilter) return;
+    const url = new URL(location.href);
+    if (next === 'all') url.searchParams.delete('type');
+    else url.searchParams.set('type', next);
+    url.hash = '';
+    history.pushState(null, '', url);
+    typeFilter = next;
     navigationLock = null;
     applyTypeFilter();
 });
