@@ -224,7 +224,7 @@ const nextButton = document.getElementById('tabs-next');
 const typeFilterSelect = document.getElementById('game-type-filter');
 const TYPE_FILTERS = {
     all: { label: '全部遊戲', match: () => true },
-    misi: { label: 'Mi/Si', match: (id) => /^(?:M|SI)\d/i.test(id) },
+    minigame: { label: 'MiniGame', match: (id) => /^M\d/i.test(id) },
     ai: { label: 'AI', match: (id) => id !== 'AI' && /^AI/i.test(id) },
 };
 const siteRoot = new URL('.', document.baseURI);
