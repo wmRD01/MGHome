@@ -34,6 +34,9 @@ const KNOWN_GAMES = [
   ['AI_M7', 'BMS1GAI_M7', 'AI M7', 'AI M7'],
   ['AI_M8', 'BMS1GAI_M8', 'AI M8', 'AI M8'],
   ['AI_M9', 'BMS1GAI_M9', 'AI M9', 'AI M9'],
+  ['AI_M10', 'BMS1GAI_M10', 'AI M10', 'AI M10'],
+  ['AI_M11', 'BMS1GAI_M11', 'AI M11', 'AI M11'],
+  ['AI_M12', 'BMS1GAI_M12', 'AI M12', 'AI M12'],
   ['SI8', 'Si8_CrashMarket', '崩盤市場', 'Crash Market'],
   ['TEST', 'Test', '測試場', 'Test Build'],
 ];

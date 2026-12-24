@@ -1,0 +1,257 @@
+GardenFlowers.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BeeBody
+  rotate: false
+  xy: 2, 2
+  size: 421, 416
+  orig: 421, 416
+  offset: 0, 0
+  index: -1
+UpperStem
+  rotate: false
+  xy: 427, 2
+  size: 295, 359
+  orig: 295, 359
+  offset: 0, 0
+  index: -1
+LowerStemLadybug
+  rotate: false
+  xy: 726, 2
+  size: 153, 307
+  orig: 153, 307
+  offset: 0, 0
+  index: -1
+BudSepalLeft
+  rotate: false
+  xy: 883, 2
+  size: 150, 300
+  orig: 150, 300
+  offset: 0, 0
+  index: -1
+BudCrown
+  rotate: false
+  xy: 1037, 2
+  size: 281, 297
+  orig: 281, 297
+  offset: 0, 0
+  index: -1
+BudSepalRight
+  rotate: false
+  xy: 1322, 2
+  size: 163, 283
+  orig: 163, 283
+  offset: 0, 0
+  index: -1
+BananaPetal02
+  rotate: false
+  xy: 1489, 2
+  size: 275, 267
+  orig: 275, 267
+  offset: 0, 0
+  index: -1
+GoldMinePetal03
+  rotate: false
+  xy: 1768, 2
+  size: 160, 264
+  orig: 160, 264
+  offset: 0, 0
+  index: -1
+GoldMinePetal02
+  rotate: false
+  xy: 2, 422
+  size: 224, 263
+  orig: 224, 263
+  offset: 0, 0
+  index: -1
+GoldMinePetal04
+  rotate: false
+  xy: 230, 422
+  size: 245, 260
+  orig: 245, 260
+  offset: 0, 0
+  index: -1
+BananaPetal01
+  rotate: false
+  xy: 479, 422
+  size: 279, 260
+  orig: 279, 260
+  offset: 0, 0
+  index: -1
+GoldMinePetal08
+  rotate: false
+  xy: 762, 422
+  size: 160, 254
+  orig: 160, 254
+  offset: 0, 0
+  index: -1
+SilverMinePetal02
+  rotate: false
+  xy: 926, 422
+  size: 167, 253
+  orig: 167, 253
+  offset: 0, 0
+  index: -1
+BeeWingNear
+  rotate: false
+  xy: 1097, 422
+  size: 318, 249
+  orig: 318, 249
+  offset: 0, 0
+  index: -1
+GoldMineHeart
+  rotate: false
+  xy: 1419, 422
+  size: 244, 248
+  orig: 244, 248
+  offset: 0, 0
+  index: -1
+SilverMinePetal01
+  rotate: false
+  xy: 1667, 422
+  size: 234, 243
+  orig: 234, 243
+  offset: 0, 0
+  index: -1
+GoldMinePetal09
+  rotate: false
+  xy: 2, 689
+  size: 226, 240
+  orig: 226, 240
+  offset: 0, 0
+  index: -1
+SilverMinePetal06
+  rotate: false
+  xy: 232, 689
+  size: 252, 240
+  orig: 252, 240
+  offset: 0, 0
+  index: -1
+SilverMinePetal07
+  rotate: false
+  xy: 488, 689
+  size: 174, 240
+  orig: 174, 240
+  offset: 0, 0
+  index: -1
+BananaPetal04
+  rotate: false
+  xy: 666, 689
+  size: 254, 240
+  orig: 254, 240
+  offset: 0, 0
+  index: -1
+GoldMinePetal07
+  rotate: false
+  xy: 924, 689
+  size: 240, 238
+  orig: 240, 238
+  offset: 0, 0
+  index: -1
+SilverMinePetal05
+  rotate: false
+  xy: 1168, 689
+  size: 252, 237
+  orig: 252, 237
+  offset: 0, 0
+  index: -1
+BananaPetal03
+  rotate: false
+  xy: 1424, 689
+  size: 309, 237
+  orig: 309, 237
+  offset: 0, 0
+  index: -1
+GoldMinePetal01
+  rotate: false
+  xy: 1737, 689
+  size: 247, 231
+  orig: 247, 231
+  offset: 0, 0
+  index: -1
+SilverMinePetal08
+  rotate: false
+  xy: 2, 933
+  size: 225, 229
+  orig: 225, 229
+  offset: 0, 0
+  index: -1
+BeeWingFar
+  rotate: false
+  xy: 231, 933
+  size: 194, 229
+  orig: 194, 229
+  offset: 0, 0
+  index: -1
+SilverMinePetal03
+  rotate: false
+  xy: 429, 933
+  size: 254, 224
+  orig: 254, 224
+  offset: 0, 0
+  index: -1
+LeafRight
+  rotate: false
+  xy: 687, 933
+  size: 248, 220
+  orig: 248, 220
+  offset: 0, 0
+  index: -1
+BananaHeart
+  rotate: false
+  xy: 939, 933
+  size: 224, 215
+  orig: 224, 215
+  offset: 0, 0
+  index: -1
+LeafLeft
+  rotate: false
+  xy: 1167, 933
+  size: 262, 198
+  orig: 262, 198
+  offset: 0, 0
+  index: -1
+GoldMinePetal10
+  rotate: false
+  xy: 1433, 933
+  size: 261, 181
+  orig: 261, 181
+  offset: 0, 0
+  index: -1
+GoldMinePetal06
+  rotate: false
+  xy: 1698, 933
+  size: 245, 177
+  orig: 245, 177
+  offset: 0, 0
+  index: -1
+SilverMinePetal09
+  rotate: false
+  xy: 2, 1166
+  size: 236, 168
+  orig: 236, 168
+  offset: 0, 0
+  index: -1
+SilverMinePetal04
+  rotate: false
+  xy: 242, 1166
+  size: 254, 166
+  orig: 254, 166
+  offset: 0, 0
+  index: -1
+SilverMineHeart
+  rotate: false
+  xy: 500, 1166
+  size: 163, 162
+  orig: 163, 162
+  offset: 0, 0
+  index: -1
+GoldMinePetal05
+  rotate: false
+  xy: 667, 1166
+  size: 247, 142
+  orig: 247, 142
+  offset: 0, 0
+  index: -1

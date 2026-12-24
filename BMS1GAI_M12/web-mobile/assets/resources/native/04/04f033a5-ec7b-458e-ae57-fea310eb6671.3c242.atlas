@@ -1,0 +1,55 @@
+
+Puffin.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+torso
+  rotate: false
+  xy: 2, 2
+  size: 419, 478
+  orig: 419, 478
+  offset: 0, 0
+  index: -1
+flipper
+  rotate: false
+  xy: 425, 2
+  size: 279, 379
+  orig: 279, 379
+  offset: 0, 0
+  index: -1
+cheek
+  rotate: false
+  xy: 2, 484
+  size: 316, 262
+  orig: 316, 262
+  offset: 0, 0
+  index: -1
+bill
+  rotate: false
+  xy: 322, 484
+  size: 250, 259
+  orig: 250, 259
+  offset: 0, 0
+  index: -1
+peaked-cap
+  rotate: false
+  xy: 576, 484
+  size: 409, 218
+  orig: 409, 218
+  offset: 0, 0
+  index: -1
+hull
+  rotate: false
+  xy: 2, 750
+  size: 82, 69
+  orig: 82, 69
+  offset: 0, 0
+  index: -1
+pupil
+  rotate: false
+  xy: 88, 750
+  size: 26, 27
+  orig: 26, 27
+  offset: 0, 0
+  index: -1
