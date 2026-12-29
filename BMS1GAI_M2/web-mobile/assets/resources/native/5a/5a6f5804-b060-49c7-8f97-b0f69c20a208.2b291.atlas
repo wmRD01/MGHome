@@ -1,0 +1,194 @@
+TwinChi.png
+size: 1536,1000
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+waterLeft
+  rotate: false
+  xy: 4, 4
+  size: 188, 376
+  orig: 188, 376
+  offset: 0, 0
+  index: -1
+waterRight
+  rotate: false
+  xy: 200, 4
+  size: 188, 376
+  orig: 188, 376
+  offset: 0, 0
+  index: -1
+fireLeft
+  rotate: false
+  xy: 396, 4
+  size: 188, 376
+  orig: 188, 376
+  offset: 0, 0
+  index: -1
+fireRight
+  rotate: false
+  xy: 592, 4
+  size: 188, 376
+  orig: 188, 376
+  offset: 0, 0
+  index: -1
+waterMask
+  rotate: false
+  xy: 788, 4
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+fireMask
+  rotate: false
+  xy: 1156, 4
+  size: 360, 360
+  orig: 360, 360
+  offset: 0, 0
+  index: -1
+moon
+  rotate: false
+  xy: 4, 388
+  size: 294, 294
+  orig: 294, 294
+  offset: 0, 0
+  index: -1
+waterArc
+  rotate: false
+  xy: 306, 388
+  size: 286, 286
+  orig: 286, 286
+  offset: 0, 0
+  index: -1
+fireArc
+  rotate: false
+  xy: 600, 388
+  size: 286, 286
+  orig: 286, 286
+  offset: 0, 0
+  index: -1
+waterCut
+  rotate: false
+  xy: 894, 388
+  size: 276, 276
+  orig: 276, 276
+  offset: 0, 0
+  index: -1
+fireCut
+  rotate: false
+  xy: 1178, 388
+  size: 276, 276
+  orig: 276, 276
+  offset: 0, 0
+  index: -1
+waterRush
+  rotate: false
+  xy: 4, 690
+  size: 318, 220
+  orig: 318, 220
+  offset: 0, 0
+  index: -1
+fireRush
+  rotate: false
+  xy: 330, 690
+  size: 318, 220
+  orig: 318, 220
+  offset: 0, 0
+  index: -1
+haze
+  rotate: false
+  xy: 656, 690
+  size: 240, 144
+  orig: 240, 144
+  offset: 0, 0
+  index: -1
+waterJaw
+  rotate: false
+  xy: 904, 690
+  size: 132, 126
+  orig: 132, 126
+  offset: 0, 0
+  index: -1
+fireJaw
+  rotate: false
+  xy: 1044, 690
+  size: 132, 126
+  orig: 132, 126
+  offset: 0, 0
+  index: -1
+waterHalo
+  rotate: false
+  xy: 1184, 690
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+fireHalo
+  rotate: false
+  xy: 1312, 690
+  size: 120, 108
+  orig: 120, 108
+  offset: 0, 0
+  index: -1
+goldTrail
+  rotate: false
+  xy: 4, 918
+  size: 264, 76
+  orig: 264, 76
+  offset: 0, 0
+  index: -1
+waterFloor
+  rotate: false
+  xy: 276, 918
+  size: 306, 74
+  orig: 306, 74
+  offset: 0, 0
+  index: -1
+fireFloor
+  rotate: false
+  xy: 590, 918
+  size: 306, 74
+  orig: 306, 74
+  offset: 0, 0
+  index: -1
+ink
+  rotate: false
+  xy: 904, 918
+  size: 156, 64
+  orig: 156, 64
+  offset: 0, 0
+  index: -1
+goldStar
+  rotate: false
+  xy: 1068, 918
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+fireCurl
+  rotate: false
+  xy: 1136, 918
+  size: 92, 51
+  orig: 92, 51
+  offset: 0, 0
+  index: -1
+waterCurl
+  rotate: false
+  xy: 1236, 918
+  size: 92, 51
+  orig: 92, 51
+  offset: 0, 0
+  index: -1
+aquaDrop
+  rotate: false
+  xy: 1336, 918
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+ember
+  rotate: false
+  xy: 1388, 918
+  size: 46, 43
+  orig: 46, 43
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,137 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "main",
+    "deps": [
+        "internal",
+        "resources"
+    ],
+    "uuids": [
+        "0104473d6",
+        "05f2e77d-570a-4558-bf7c-cedb4bca46fb@f9941",
+        "14539d0c7",
+        "14539d0c7@6c48a",
+        "157004b9e",
+        "157004b9e@6c48a",
+        "18a4c306-4080-4323-8278-4509bbe6e91b",
+        "1c2d4707c",
+        "1c2d4707c@6c48a",
+        "24843afb-418c-45b2-b5fa-77f6574b9518@f9941",
+        "25f8467c-a876-43aa-baac-ef6c4b527af1@f9941",
+        "3b601ff6-707c-44c2-bd49-b08750c2f813",
+        "3fc8a233-78f3-43eb-bb1c-96e9a899349d@f9941",
+        "44444f5d-efd7-4a56-afbd-1f0a45fac64a",
+        "73984591-42b6-4aa5-bebe-2647bd1a58a6",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@6c48a",
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "7e4239da-bebd-447b-8478-74ad2a1e0c7a@f9941",
+        "8de20edf-43c7-4605-a20b-23d5fde88d73",
+        "8febe4db-964f-4d31-9c22-3fa7dd9db36e@f9941",
+        "90a50097-f79e-4631-b695-26ec7486b3e8@f9941",
+        "9ac3b3b4-b266-4cf8-b3c7-51a50339d882@f9941",
+        "a53c5110-7a61-4751-9ea9-d29c90298371",
+        "ba21476f-2866-4f81-9c4d-6e359316e448",
+        "c1f94ef7-375c-4ea1-b2d4-d937f671fd3e@f9941",
+        "c3ad9198-c136-40d6-9496-f130dc33645f@f9941",
+        "cb4920e2-5e7e-4316-b293-ec1925c26c6f@f9941",
+        "dae82b9b-0673-4c63-adb2-bd0df7f7eb56",
+        "ddf620c4-bceb-4c30-be18-6d4861069ca4",
+        "e3f24ad0-2550-437d-9734-fe0539c4b277@f9941",
+        "f6baf399-c2be-4d84-bab9-ba7b4c1e2054@f9941",
+        "fa4ba7c3-9da7-49b0-a2f5-0bca2d89f595@f9941",
+        "fd8ec536-a354-4a17-9c74-4f3883c378c8"
+    ],
+    "paths": {
+        "73984591-42b6-4aa5-bebe-2647bd1a58a6": [
+            "db:/assets/Scene/Game",
+            "cc.SceneAsset",
+            1
+        ],
+        "44444f5d-efd7-4a56-afbd-1f0a45fac64a": [
+            "db:/assets/Scene/Loading",
+            "cc.SceneAsset",
+            1
+        ],
+        "fd8ec536-a354-4a17-9c74-4f3883c378c8": [
+            "db:/internal/default_renderpipeline/builtin-forward",
+            "cc.RenderPipeline",
+            1
+        ],
+        "ba21476f-2866-4f81-9c4d-6e359316e448": [
+            "db:/internal/physics/default-physics-material",
+            "cc.PhysicsMaterial",
+            1
+        ]
+    },
+    "scenes": {
+        "db://assets/Scene/Game.scene": "73984591-42b6-4aa5-bebe-2647bd1a58a6",
+        "db://assets/Scene/Loading.scene": "44444f5d-efd7-4a56-afbd-1f0a45fac64a"
+    },
+    "packs": {
+        "0104473d6": [
+            "05f2e77d-570a-4558-bf7c-cedb4bca46fb@f9941",
+            "14539d0c7",
+            "14539d0c7@6c48a",
+            "157004b9e",
+            "157004b9e@6c48a",
+            "18a4c306-4080-4323-8278-4509bbe6e91b",
+            "1c2d4707c",
+            "1c2d4707c@6c48a",
+            "24843afb-418c-45b2-b5fa-77f6574b9518@f9941",
+            "25f8467c-a876-43aa-baac-ef6c4b527af1@f9941",
+            "3fc8a233-78f3-43eb-bb1c-96e9a899349d@f9941",
+            "44444f5d-efd7-4a56-afbd-1f0a45fac64a",
+            "73984591-42b6-4aa5-bebe-2647bd1a58a6",
+            "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca",
+            "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@6c48a",
+            "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+            "7e4239da-bebd-447b-8478-74ad2a1e0c7a@f9941",
+            "8de20edf-43c7-4605-a20b-23d5fde88d73",
+            "8febe4db-964f-4d31-9c22-3fa7dd9db36e@f9941",
+            "90a50097-f79e-4631-b695-26ec7486b3e8@f9941",
+            "9ac3b3b4-b266-4cf8-b3c7-51a50339d882@f9941",
+            "a53c5110-7a61-4751-9ea9-d29c90298371",
+            "c1f94ef7-375c-4ea1-b2d4-d937f671fd3e@f9941",
+            "c3ad9198-c136-40d6-9496-f130dc33645f@f9941",
+            "cb4920e2-5e7e-4316-b293-ec1925c26c6f@f9941",
+            "ddf620c4-bceb-4c30-be18-6d4861069ca4",
+            "e3f24ad0-2550-437d-9734-fe0539c4b277@f9941",
+            "f6baf399-c2be-4d84-bab9-ba7b4c1e2054@f9941",
+            "fa4ba7c3-9da7-49b0-a2f5-0bca2d89f595@f9941",
+            "fd8ec536-a354-4a17-9c74-4f3883c378c8"
+        ]
+    },
+    "versions": {
+        "import": [
+            "0104473d6",
+            "57bdd",
+            "dae82b9b-0673-4c63-adb2-bd0df7f7eb56",
+            "1f643"
+        ],
+        "native": [
+            "14539d0c7",
+            "1f0e9",
+            "157004b9e",
+            "f302d",
+            "1c2d4707c",
+            "e6235",
+            "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca",
+            "cea68"
+        ]
+    },
+    "redirect": [
+        "3b601ff6-707c-44c2-bd49-b08750c2f813",
+        "1",
+        "ba21476f-2866-4f81-9c4d-6e359316e448",
+        "0"
+    ],
+    "debug": true,
+    "extensionMap": {
+        ".cconb": [
+            "dae82b9b-0673-4c63-adb2-bd0df7f7eb56"
+        ]
+    },
+    "hasPreloadScript": true,
+    "dependencyRelationships": {}
+}

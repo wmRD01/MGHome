@@ -253,6 +253,7 @@ const TYPE_FILTERS = {
     all: { label: '全部遊戲', match: () => true },
     minigame: { label: 'MiniGame', match: (id) => /^M\d/i.test(id) },
     ai: { label: 'AI', match: (id) => id !== 'AI' && /^AI/i.test(id) },
+    bonus: { label: 'Bonus', match: (id) => id === 'AI_M1' },
 };
 const siteRoot = new URL('.', document.baseURI);
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -370,7 +371,7 @@ function createEntry(game, index) {
     card.querySelector('.game-description').textContent = detail.description;
     card.querySelector('.genre-tag').textContent = detail.genre;
     const button = card.querySelector('.launch-button');
-    button.href = new URL(game.url, siteRoot).href;
+    button.href = launchHref(game);
     button.setAttribute('aria-label', `開始遊戲：${game.id} ${detail.title.join('')}`);
     const art = card.querySelector('.game-art');
     if (game.id === 'M1') art.append(document.getElementById('m1-art-template').content.cloneNode(true));
@@ -444,12 +445,23 @@ function renderLibrary(games) {
     });
 }
 
+function launchHref(game) {
+    const url = new URL(game.url, siteRoot);
+    if (typeFilter === 'bonus') url.searchParams.set('bonus', '1');
+    return url.href;
+}
+
+function updateLaunchLinks() {
+    for (const entry of entries.values()) entry.button.href = launchHref(entry.game);
+}
+
 function shownEntries() {
     return Array.from(entries.entries()).filter(([, entry]) => !entry.card.hidden);
 }
 
 function applyTypeFilter({ activate = true } = {}) {
     const rule = TYPE_FILTERS[typeFilter] || TYPE_FILTERS.all;
+    updateLaunchLinks();
     const visible = [];
     for (const entry of entries.values()) {
         const show = rule.match(entry.game.id);

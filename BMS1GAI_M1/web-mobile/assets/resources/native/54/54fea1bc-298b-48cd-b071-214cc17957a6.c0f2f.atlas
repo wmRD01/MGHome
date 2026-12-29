@@ -1,0 +1,61 @@
+TeaWin.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sign
+  rotate: false
+  xy: 2, 2
+  size: 764, 114
+  orig: 764, 114
+  offset: 0, 0
+  index: -1
+scarf
+  rotate: false
+  xy: 774, 2
+  size: 230, 168
+  orig: 230, 168
+  offset: 0, 0
+  index: -1
+disk
+  rotate: false
+  xy: 2, 120
+  size: 350, 350
+  orig: 350, 350
+  offset: 0, 0
+  index: -1
+chef
+  rotate: false
+  xy: 354, 120
+  size: 366, 326
+  orig: 366, 326
+  offset: 0, 0
+  index: -1
+title
+  rotate: false
+  xy: 722, 176
+  size: 300, 116
+  orig: 300, 116
+  offset: 0, 0
+  index: -1
+steam
+  rotate: false
+  xy: 724, 298
+  size: 72, 150
+  orig: 72, 150
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 800, 298
+  size: 50, 62
+  orig: 50, 62
+  offset: 0, 0
+  index: -1
+paw
+  rotate: false
+  xy: 854, 298
+  size: 100, 80
+  orig: 100, 80
+  offset: 0, 0
+  index: -1

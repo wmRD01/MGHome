@@ -1,0 +1,56 @@
+{
+    "importBase": "import",
+    "nativeBase": "native",
+    "name": "textMeshPro",
+    "deps": [],
+    "uuids": [
+        "02ba354a1",
+        "04dbf90a-085c-4507-8f35-2ec5ba5d35bb",
+        "3a2b4db8-942e-4e22-9d7e-7075d3002300",
+        "826ba4ea-bcaa-4a5d-bf75-35d010607422",
+        "98dc8001-c300-4b13-9aa6-458861019598"
+    ],
+    "paths": {
+        "98dc8001-c300-4b13-9aa6-458861019598": [
+            "shader/effects/CustomMeshPro",
+            "cc.EffectAsset",
+            1
+        ],
+        "04dbf90a-085c-4507-8f35-2ec5ba5d35bb": [
+            "shader/effects/textMeshPro",
+            "cc.EffectAsset",
+            1
+        ],
+        "3a2b4db8-942e-4e22-9d7e-7075d3002300": [
+            "shader/materials/CustomMeshPro",
+            "cc.Material",
+            1
+        ],
+        "826ba4ea-bcaa-4a5d-bf75-35d010607422": [
+            "shader/materials/textMeshPro",
+            "cc.Material",
+            1
+        ]
+    },
+    "scenes": {},
+    "packs": {
+        "02ba354a1": [
+            "04dbf90a-085c-4507-8f35-2ec5ba5d35bb",
+            "3a2b4db8-942e-4e22-9d7e-7075d3002300",
+            "826ba4ea-bcaa-4a5d-bf75-35d010607422",
+            "98dc8001-c300-4b13-9aa6-458861019598"
+        ]
+    },
+    "versions": {
+        "import": [
+            "02ba354a1",
+            "cb365"
+        ],
+        "native": []
+    },
+    "redirect": [],
+    "debug": true,
+    "extensionMap": {},
+    "hasPreloadScript": true,
+    "dependencyRelationships": {}
+}
