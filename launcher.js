@@ -378,6 +378,21 @@ function createEntry(game, index) {
     else if (window.CocosGameArt && Object.hasOwn(window.CocosGameArt, game.id)) {
         // SVG strings are authored locally, never from API text.
         art.innerHTML = window.CocosGameArt[game.id];
+    } else if (/^AI_M\d+$/.test(game.id)) {
+        const img = document.createElement('img');
+        img.className = 'cover-art';
+        img.src = `covers/${game.id}.png`;
+        img.alt = '';
+        img.decoding = 'async';
+        img.addEventListener('error', () => {
+            img.remove();
+            if (art.querySelector('.fallback-art')) return;
+            const fallback = document.createElement('span');
+            fallback.className = 'fallback-art';
+            fallback.textContent = game.id;
+            art.prepend(fallback);
+        }, { once: true });
+        art.append(img);
     } else {
         const fallback = document.createElement('span');
         fallback.className = 'fallback-art';

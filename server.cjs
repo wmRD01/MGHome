@@ -232,6 +232,8 @@ function createHandler(buildRoot, launcherRoot) {
       const launcherFile = pathname === '/' ? 'index.html' : pathname.slice(1);
       if (LAUNCHER_FILES.has(launcherFile)) {
         file = await existingFile(launcherRoot, launcherFile);
+      } else if (/^covers\/AI_M\d+\.png$/.test(launcherFile)) {
+        file = await existingFile(launcherRoot, launcherFile);
       } else {
         const gameRoute = pathname.match(/^\/([^/]+)\/web-mobile\/(.+)$/);
         if (gameRoute) {
