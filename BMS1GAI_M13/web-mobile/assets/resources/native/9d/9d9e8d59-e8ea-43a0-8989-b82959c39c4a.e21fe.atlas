@@ -1,0 +1,132 @@
+
+Crow.png
+size: 1280, 1200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tailC
+  rotate: false
+  xy: 347, 3
+  size: 194, 397
+  orig: 194, 397
+  offset: 0, 0
+  index: -1
+tailB
+  rotate: false
+  xy: 3, 3
+  size: 338, 520
+  orig: 338, 520
+  offset: 0, 0
+  index: -1
+tailA
+  rotate: false
+  xy: 547, 3
+  size: 344, 373
+  orig: 344, 373
+  offset: 0, 0
+  index: -1
+chest
+  rotate: false
+  xy: 3, 529
+  size: 449, 240
+  orig: 449, 240
+  offset: 0, 0
+  index: -1
+neckFill
+  rotate: false
+  xy: 203, 775
+  size: 222, 149
+  orig: 222, 149
+  offset: 0, 0
+  index: -1
+neck
+  rotate: false
+  xy: 459, 678
+  size: 275, 218
+  orig: 275, 218
+  offset: 0, 0
+  index: -1
+wingLow
+  rotate: false
+  xy: 741, 886
+  size: 487, 171
+  orig: 487, 171
+  offset: 0, 0
+  index: -1
+wingMid
+  rotate: false
+  xy: 597, 1063
+  size: 420, 132
+  orig: 420, 132
+  offset: 0, 0
+  index: -1
+wingHigh
+  rotate: false
+  xy: 547, 382
+  size: 453, 290
+  orig: 453, 290
+  offset: 0, 0
+  index: -1
+head
+  rotate: false
+  xy: 741, 678
+  size: 350, 202
+  orig: 350, 202
+  offset: 0, 0
+  index: -1
+lower
+  rotate: false
+  xy: 1023, 1063
+  size: 105, 61
+  orig: 105, 61
+  offset: 0, 0
+  index: -1
+upper
+  rotate: false
+  xy: 3, 981
+  size: 114, 95
+  orig: 114, 95
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 123, 1027
+  size: 44, 35
+  orig: 44, 35
+  offset: 0, 0
+  index: -1
+lid
+  rotate: false
+  xy: 123, 981
+  size: 51, 40
+  orig: 51, 40
+  offset: 0, 0
+  index: -1
+shoulder
+  rotate: false
+  xy: 203, 930
+  size: 387, 140
+  orig: 387, 140
+  offset: 0, 0
+  index: -1
+rearFoot
+  rotate: false
+  xy: 1007, 3
+  size: 175, 204
+  orig: 175, 204
+  offset: 0, 0
+  index: -1
+midFoot
+  rotate: false
+  xy: 1097, 213
+  size: 139, 176
+  orig: 139, 176
+  offset: 0, 0
+  index: -1
+frontFoot
+  rotate: false
+  xy: 3, 775
+  size: 193, 200
+  orig: 193, 200
+  offset: 0, 0
+  index: -1
