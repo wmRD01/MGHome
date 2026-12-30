@@ -1,0 +1,299 @@
+GardenBloom.png
+size: 1536,1400
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+can
+  rotate: false
+  xy: 3, 3
+  size: 968, 512
+  orig: 968, 512
+  offset: 0, 0
+  index: -1
+wash
+  rotate: false
+  xy: 977, 3
+  size: 396, 264
+  orig: 396, 264
+  offset: 0, 0
+  index: -1
+tin
+  rotate: false
+  xy: 3, 521
+  size: 590, 244
+  orig: 590, 244
+  offset: 0, 0
+  index: -1
+BananaPetal02
+  rotate: false
+  xy: 599, 521
+  size: 193, 187
+  orig: 193, 187
+  offset: 0, 0
+  index: -1
+GoldMinePetal03
+  rotate: false
+  xy: 798, 521
+  size: 112, 185
+  orig: 112, 185
+  offset: 0, 0
+  index: -1
+GoldMinePetal02
+  rotate: false
+  xy: 916, 521
+  size: 157, 185
+  orig: 157, 185
+  offset: 0, 0
+  index: -1
+cutW
+  rotate: false
+  xy: 1079, 521
+  size: 208, 184
+  orig: 208, 184
+  offset: 0, 0
+  index: -1
+cutI
+  rotate: false
+  xy: 1293, 521
+  size: 115, 184
+  orig: 115, 184
+  offset: 0, 0
+  index: -1
+cutN
+  rotate: false
+  xy: 3, 771
+  size: 161, 184
+  orig: 161, 184
+  offset: 0, 0
+  index: -1
+GoldMinePetal04
+  rotate: false
+  xy: 170, 771
+  size: 172, 182
+  orig: 172, 182
+  offset: 0, 0
+  index: -1
+BananaPetal01
+  rotate: false
+  xy: 348, 771
+  size: 196, 182
+  orig: 196, 182
+  offset: 0, 0
+  index: -1
+GoldMinePetal08
+  rotate: false
+  xy: 550, 771
+  size: 112, 178
+  orig: 112, 178
+  offset: 0, 0
+  index: -1
+SilverMinePetal02
+  rotate: false
+  xy: 668, 771
+  size: 117, 178
+  orig: 117, 178
+  offset: 0, 0
+  index: -1
+GoldMineHeart
+  rotate: false
+  xy: 791, 771
+  size: 171, 174
+  orig: 171, 174
+  offset: 0, 0
+  index: -1
+SilverMinePetal01
+  rotate: false
+  xy: 968, 771
+  size: 164, 171
+  orig: 164, 171
+  offset: 0, 0
+  index: -1
+GoldMinePetal09
+  rotate: false
+  xy: 1138, 771
+  size: 159, 168
+  orig: 159, 168
+  offset: 0, 0
+  index: -1
+SilverMinePetal06
+  rotate: false
+  xy: 1303, 771
+  size: 177, 168
+  orig: 177, 168
+  offset: 0, 0
+  index: -1
+SilverMinePetal07
+  rotate: false
+  xy: 3, 961
+  size: 122, 168
+  orig: 122, 168
+  offset: 0, 0
+  index: -1
+BananaPetal04
+  rotate: false
+  xy: 131, 961
+  size: 178, 168
+  orig: 178, 168
+  offset: 0, 0
+  index: -1
+GoldMinePetal07
+  rotate: false
+  xy: 315, 961
+  size: 168, 167
+  orig: 168, 167
+  offset: 0, 0
+  index: -1
+SilverMinePetal05
+  rotate: false
+  xy: 489, 961
+  size: 177, 166
+  orig: 177, 166
+  offset: 0, 0
+  index: -1
+BananaPetal03
+  rotate: false
+  xy: 672, 961
+  size: 217, 166
+  orig: 217, 166
+  offset: 0, 0
+  index: -1
+GoldMinePetal01
+  rotate: false
+  xy: 895, 961
+  size: 173, 162
+  orig: 173, 162
+  offset: 0, 0
+  index: -1
+SilverMinePetal08
+  rotate: false
+  xy: 1074, 961
+  size: 158, 161
+  orig: 158, 161
+  offset: 0, 0
+  index: -1
+SilverMinePetal03
+  rotate: false
+  xy: 1238, 961
+  size: 178, 157
+  orig: 178, 157
+  offset: 0, 0
+  index: -1
+LeafRight
+  rotate: false
+  xy: 3, 1135
+  size: 174, 154
+  orig: 174, 154
+  offset: 0, 0
+  index: -1
+BananaHeart
+  rotate: false
+  xy: 183, 1135
+  size: 157, 151
+  orig: 157, 151
+  offset: 0, 0
+  index: -1
+LeafLeft
+  rotate: false
+  xy: 346, 1135
+  size: 184, 139
+  orig: 184, 139
+  offset: 0, 0
+  index: -1
+GoldMinePetal10
+  rotate: false
+  xy: 536, 1135
+  size: 183, 127
+  orig: 183, 127
+  offset: 0, 0
+  index: -1
+GoldMinePetal06
+  rotate: false
+  xy: 725, 1135
+  size: 172, 124
+  orig: 172, 124
+  offset: 0, 0
+  index: -1
+SilverMinePetal09
+  rotate: false
+  xy: 903, 1135
+  size: 166, 118
+  orig: 166, 118
+  offset: 0, 0
+  index: -1
+SilverMinePetal04
+  rotate: false
+  xy: 1075, 1135
+  size: 178, 117
+  orig: 178, 117
+  offset: 0, 0
+  index: -1
+SilverMineHeart
+  rotate: false
+  xy: 1259, 1135
+  size: 115, 114
+  orig: 115, 114
+  offset: 0, 0
+  index: -1
+lip
+  rotate: false
+  xy: 3, 1295
+  size: 415, 100
+  orig: 415, 100
+  offset: 0, 0
+  index: -1
+GoldMinePetal05
+  rotate: false
+  xy: 424, 1295
+  size: 173, 100
+  orig: 173, 100
+  offset: 0, 0
+  index: -1
+glint
+  rotate: false
+  xy: 603, 1295
+  size: 60, 82
+  orig: 60, 82
+  offset: 0, 0
+  index: -1
+ribbon-upper
+  rotate: false
+  xy: 669, 1295
+  size: 228, 80
+  orig: 228, 80
+  offset: 0, 0
+  index: -1
+ribbon-lower
+  rotate: false
+  xy: 903, 1295
+  size: 187, 80
+  orig: 187, 80
+  offset: 0, 0
+  index: -1
+rain
+  rotate: false
+  xy: 1096, 1295
+  size: 42, 68
+  orig: 42, 68
+  offset: 0, 0
+  index: -1
+scarf-knot
+  rotate: false
+  xy: 1144, 1295
+  size: 37, 33
+  orig: 37, 33
+  offset: 0, 0
+  index: -1
+pollen
+  rotate: false
+  xy: 1187, 1295
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+shade
+  rotate: false
+  xy: 1219, 1295
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1

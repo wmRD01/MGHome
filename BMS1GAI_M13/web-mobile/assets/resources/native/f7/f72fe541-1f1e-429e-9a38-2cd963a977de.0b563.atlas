@@ -1,0 +1,97 @@
+
+WinScroll.png
+size: 1536, 740
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aura
+  rotate: false
+  xy: 4, 4
+  size: 684, 424
+  orig: 684, 424
+  offset: 0, 0
+  index: -1
+rod
+  rotate: false
+  xy: 696, 4
+  size: 84, 294
+  orig: 84, 294
+  offset: 0, 0
+  index: -1
+sun
+  rotate: false
+  xy: 788, 4
+  size: 270, 270
+  orig: 270, 270
+  offset: 0, 0
+  index: -1
+silk
+  rotate: false
+  xy: 4, 436
+  size: 824, 186
+  orig: 824, 186
+  offset: 0, 0
+  index: -1
+pendant
+  rotate: false
+  xy: 836, 436
+  size: 64, 170
+  orig: 64, 170
+  offset: 0, 0
+  index: -1
+win
+  rotate: false
+  xy: 908, 436
+  size: 410, 156
+  orig: 410, 156
+  offset: 0, 0
+  index: -1
+featherL
+  rotate: false
+  xy: 4, 630
+  size: 326, 104
+  orig: 326, 104
+  offset: 0, 0
+  index: -1
+featherR
+  rotate: false
+  xy: 338, 630
+  size: 326, 104
+  orig: 326, 104
+  offset: 0, 0
+  index: -1
+gleam
+  rotate: false
+  xy: 672, 630
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+cloudL
+  rotate: false
+  xy: 782, 630
+  size: 170, 98
+  orig: 170, 98
+  offset: 0, 0
+  index: -1
+cloudR
+  rotate: false
+  xy: 960, 630
+  size: 170, 98
+  orig: 170, 98
+  offset: 0, 0
+  index: -1
+clasp
+  rotate: false
+  xy: 1138, 630
+  size: 82, 82
+  orig: 82, 82
+  offset: 0, 0
+  index: -1
+shade
+  rotate: false
+  xy: 1228, 630
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

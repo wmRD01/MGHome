@@ -190,8 +190,7 @@
       "subtitle": "Dawn Crow",
       "folder": "BMS1GAI_M13",
       "url": "./BMS1GAI_M13/web-mobile/index.html",
-      "available": false,
-      "comingSoon": true
+      "available": true
     },
     {
       "id": "SI8",

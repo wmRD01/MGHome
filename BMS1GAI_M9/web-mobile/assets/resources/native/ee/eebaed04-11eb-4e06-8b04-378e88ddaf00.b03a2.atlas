@@ -1,0 +1,173 @@
+RecordRush.png
+size: 2048,1524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+discSpade
+  rotate: false
+  xy: 3, 3
+  size: 640, 640
+  orig: 640, 640
+  offset: 0, 0
+  index: -1
+discHeart
+  rotate: false
+  xy: 649, 3
+  size: 640, 640
+  orig: 640, 640
+  offset: 0, 0
+  index: -1
+discDuet
+  rotate: false
+  xy: 1295, 3
+  size: 640, 640
+  orig: 640, 640
+  offset: 0, 0
+  index: -1
+band
+  rotate: false
+  xy: 3, 649
+  size: 806, 478
+  orig: 806, 478
+  offset: 0, 0
+  index: -1
+cupSpade
+  rotate: false
+  xy: 815, 649
+  size: 212, 344
+  orig: 212, 344
+  offset: 0, 0
+  index: -1
+cupHeart
+  rotate: false
+  xy: 1033, 649
+  size: 212, 344
+  orig: 212, 344
+  offset: 0, 0
+  index: -1
+ear
+  rotate: false
+  xy: 1251, 649
+  size: 297, 317
+  orig: 297, 317
+  offset: 0, 0
+  index: -1
+pinSpade
+  rotate: false
+  xy: 1554, 649
+  size: 284, 284
+  orig: 284, 284
+  offset: 0, 0
+  index: -1
+pinHeart
+  rotate: false
+  xy: 3, 1133
+  size: 284, 284
+  orig: 284, 284
+  offset: 0, 0
+  index: -1
+haze
+  rotate: false
+  xy: 293, 1133
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+fin
+  rotate: false
+  xy: 555, 1133
+  size: 204, 191
+  orig: 204, 191
+  offset: 0, 0
+  index: -1
+readout
+  rotate: false
+  xy: 765, 1133
+  size: 512, 166
+  orig: 512, 166
+  offset: 0, 0
+  index: -1
+tip
+  rotate: false
+  xy: 1844, 649
+  size: 152, 145
+  orig: 152, 145
+  offset: 0, 0
+  index: -1
+noteSpade
+  rotate: false
+  xy: 1941, 3
+  size: 96, 123
+  orig: 96, 123
+  offset: 0, 0
+  index: -1
+noteHeart
+  rotate: false
+  xy: 1283, 1133
+  size: 96, 123
+  orig: 96, 123
+  offset: 0, 0
+  index: -1
+noteGold
+  rotate: false
+  xy: 1385, 1133
+  size: 96, 123
+  orig: 96, 123
+  offset: 0, 0
+  index: -1
+W
+  rotate: false
+  xy: 1487, 1133
+  size: 134, 122
+  orig: 134, 122
+  offset: 0, 0
+  index: -1
+I
+  rotate: false
+  xy: 1627, 1133
+  size: 60, 122
+  orig: 60, 122
+  offset: 0, 0
+  index: -1
+N
+  rotate: false
+  xy: 1693, 1133
+  size: 114, 122
+  orig: 114, 122
+  offset: 0, 0
+  index: -1
+spark
+  rotate: false
+  xy: 1813, 1133
+  size: 84, 98
+  orig: 84, 98
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 3, 1423
+  size: 252, 96
+  orig: 252, 96
+  offset: 0, 0
+  index: -1
+ice
+  rotate: false
+  xy: 2002, 649
+  size: 24, 96
+  orig: 24, 96
+  offset: 0, 0
+  index: -1
+berry
+  rotate: false
+  xy: 1903, 1133
+  size: 24, 96
+  orig: 24, 96
+  offset: 0, 0
+  index: -1
+gold
+  rotate: false
+  xy: 1933, 1133
+  size: 24, 96
+  orig: 24, 96
+  offset: 0, 0
+  index: -1

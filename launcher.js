@@ -201,6 +201,7 @@ const GAME_DETAILS = {
         theme: 'emerald',
     },
     AI_M10: {
+        code: 'MSP008',
         title: ['刺蝟', '花園'],
         english: 'Hedgehog Garden',
         tab: '刺蝟花園',
@@ -210,6 +211,7 @@ const GAME_DETAILS = {
         theme: 'emerald',
     },
     AI_M11: {
+        code: 'MSP009',
         title: ['海月', '燈船'],
         english: 'Moonjelly Lantern Boat',
         tab: '海月燈船',
@@ -219,6 +221,7 @@ const GAME_DETAILS = {
         theme: 'emerald',
     },
     AI_M12: {
+        code: 'MSL003',
         title: ['海鳥', '郵局'],
         english: 'Seabird Post',
         tab: '海鳥郵局',
@@ -228,6 +231,7 @@ const GAME_DETAILS = {
         theme: 'emerald',
     },
     AI_M13: {
+        code: 'MSL004',
         title: ['金烏', '秘卷'],
         english: 'Dawn Crow',
         tab: '金烏秘卷',

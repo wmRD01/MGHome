@@ -1,0 +1,131 @@
+MoonDrift.png
+size: 1024,1145
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+sail
+  rotate: false
+  xy: 3, 3
+  size: 996, 315
+  orig: 996, 315
+  offset: 0, 0
+  index: -1
+thread
+  rotate: false
+  xy: 1005, 3
+  size: 12, 170
+  orig: 12, 170
+  offset: 0, 0
+  index: -1
+tab
+  rotate: false
+  xy: 3, 324
+  size: 131, 282
+  orig: 131, 282
+  offset: 0, 0
+  index: -1
+letterW
+  rotate: false
+  xy: 140, 324
+  size: 282, 242
+  orig: 282, 242
+  offset: 0, 0
+  index: -1
+letterI
+  rotate: false
+  xy: 428, 324
+  size: 134, 242
+  orig: 134, 242
+  offset: 0, 0
+  index: -1
+letterN
+  rotate: false
+  xy: 568, 324
+  size: 224, 242
+  orig: 224, 242
+  offset: 0, 0
+  index: -1
+glow
+  rotate: false
+  xy: 798, 324
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+spray
+  rotate: false
+  xy: 964, 324
+  size: 26, 61
+  orig: 26, 61
+  offset: 0, 0
+  index: -1
+veil
+  rotate: false
+  xy: 996, 324
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1
+trunk
+  rotate: false
+  xy: 3, 612
+  size: 507, 224
+  orig: 507, 224
+  offset: 0, 0
+  index: -1
+wing
+  rotate: false
+  xy: 516, 612
+  size: 397, 196
+  orig: 397, 196
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 919, 612
+  size: 60, 62
+  orig: 60, 62
+  offset: 0, 0
+  index: -1
+cord
+  rotate: false
+  xy: 3, 842
+  size: 470, 177
+  orig: 470, 177
+  offset: 0, 0
+  index: -1
+lowerTail
+  rotate: false
+  xy: 479, 842
+  size: 274, 139
+  orig: 274, 139
+  offset: 0, 0
+  index: -1
+fry
+  rotate: false
+  xy: 759, 842
+  size: 110, 94
+  orig: 110, 94
+  offset: 0, 0
+  index: -1
+shine
+  rotate: false
+  xy: 875, 842
+  size: 49, 61
+  orig: 49, 61
+  offset: 0, 0
+  index: -1
+upperTail
+  rotate: false
+  xy: 3, 1025
+  size: 280, 117
+  orig: 280, 117
+  offset: 0, 0
+  index: -1
+fin
+  rotate: false
+  xy: 289, 1025
+  size: 164, 81
+  orig: 164, 81
+  offset: 0, 0
+  index: -1
