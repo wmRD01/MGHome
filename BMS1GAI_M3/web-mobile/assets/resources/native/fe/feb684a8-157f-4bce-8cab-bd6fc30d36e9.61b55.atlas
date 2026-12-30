@@ -1,0 +1,75 @@
+RuneStorm.png
+size: 1184,1008
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jormungandr
+  rotate: false
+  xy: 4, 564
+  size: 816, 408
+  orig: 816, 408
+  offset: 0, 0
+  index: -1
+mjolnir
+  rotate: false
+  xy: 836, 566
+  size: 248, 252
+  orig: 248, 252
+  offset: 0, 0
+  index: -1
+blade
+  rotate: false
+  xy: 823, 826
+  size: 360, 120
+  orig: 360, 120
+  offset: 0, 0
+  index: -1
+aegis
+  rotate: false
+  xy: 4, 4
+  size: 552, 552
+  orig: 552, 552
+  offset: 0, 0
+  index: -1
+staves
+  rotate: false
+  xy: 564, 4
+  size: 336, 336
+  orig: 336, 336
+  offset: 0, 0
+  index: -1
+wisp
+  rotate: false
+  xy: 908, 4
+  size: 268, 268
+  orig: 268, 268
+  offset: 0, 0
+  index: -1
+light
+  rotate: false
+  xy: 564, 348
+  size: 204, 204
+  orig: 204, 204
+  offset: 0, 0
+  index: -1
+needle
+  rotate: false
+  xy: 1092, 564
+  size: 86, 156
+  orig: 86, 156
+  offset: 0, 0
+  index: -1
+garnet
+  rotate: false
+  xy: 1092, 726
+  size: 84, 84
+  orig: 84, 84
+  offset: 0, 0
+  index: -1
+storm
+  rotate: false
+  xy: 777, 348
+  size: 401, 204
+  orig: 401, 204
+  offset: 0, 0
+  index: -1

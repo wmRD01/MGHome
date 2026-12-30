@@ -482,7 +482,7 @@ function renderLibrary(games) {
 
 function launchHref(game) {
     const url = new URL(game.url, siteRoot);
-    if (typeFilter === 'bonus') url.searchParams.set('bonus', '1');
+    if (typeFilter === 'bonus') url.searchParams.set('mode', 'bonus');
     return url.href;
 }
 

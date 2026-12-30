@@ -1,0 +1,145 @@
+JadeOracle.png
+size: 1152, 1216
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+mirror
+  rotate: false
+  xy: 4, 4
+  size: 718, 718
+  orig: 718, 718
+  offset: 0, 0
+  index: -1
+guardian
+  rotate: false
+  xy: 730, 4
+  size: 414, 460
+  orig: 414, 460
+  offset: 0, 0
+  index: -1
+quill
+  rotate: false
+  xy: 732, 470
+  size: 409, 120
+  orig: 409, 120
+  offset: 0, 0
+  index: -1
+haze
+  rotate: false
+  xy: 733, 598
+  size: 144, 144
+  orig: 144, 144
+  offset: 0, 0
+  index: -1
+facet
+  rotate: false
+  xy: 944, 598
+  size: 72, 96
+  orig: 72, 96
+  offset: 0, 0
+  index: -1
+tear
+  rotate: false
+  xy: 1026, 598
+  size: 116, 117
+  orig: 116, 117
+  offset: 0, 0
+  index: -1
+wake
+  rotate: false
+  xy: 4, 730
+  size: 716, 92
+  orig: 716, 92
+  offset: 0, 0
+  index: -1
+inlay
+  rotate: false
+  xy: 881, 753
+  size: 267, 264
+  orig: 267, 264
+  offset: 0, 0
+  index: -1
+insignia
+  rotate: false
+  xy: 4, 952
+  size: 306, 52
+  orig: 306, 52
+  offset: 0, 0
+  index: -1
+Symbol_1
+  rotate: false
+  xy: 4, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+Symbol_2
+  rotate: false
+  xy: 124, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+Symbol_3
+  rotate: false
+  xy: 244, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+Symbol_4
+  rotate: false
+  xy: 364, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+Symbol_5
+  rotate: false
+  xy: 484, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+Symbol_6
+  rotate: false
+  xy: 604, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+Symbol_7
+  rotate: false
+  xy: 724, 830
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+cartouche
+  rotate: false
+  xy: 4, 1024
+  size: 700, 184
+  orig: 700, 184
+  offset: 0, 0
+  index: -1
+crestW
+  rotate: false
+  xy: 712, 1032
+  size: 158, 136
+  orig: 158, 136
+  offset: 0, 0
+  index: -1
+crestI
+  rotate: false
+  xy: 875, 1032
+  size: 82, 136
+  orig: 82, 136
+  offset: 0, 0
+  index: -1
+crestN
+  rotate: false
+  xy: 962, 1032
+  size: 138, 136
+  orig: 138, 136
+  offset: 0, 0
+  index: -1

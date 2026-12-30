@@ -1,0 +1,89 @@
+YetiSnap.png
+size: 2024,460
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+peace
+  rotate: false
+  xy: 4, 4
+  size: 244, 323
+  orig: 244, 323
+  offset: 0, 0
+  index: -1
+title
+  rotate: false
+  xy: 256, 4
+  size: 482, 253
+  orig: 482, 253
+  offset: 0, 0
+  index: -1
+spool
+  rotate: false
+  xy: 746, 4
+  size: 172, 231
+  orig: 172, 231
+  offset: 0, 0
+  index: -1
+lens
+  rotate: false
+  xy: 926, 4
+  size: 218, 223
+  orig: 218, 223
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 1152, 4
+  size: 336, 215
+  orig: 336, 215
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 1496, 4
+  size: 256, 160
+  orig: 256, 160
+  offset: 0, 0
+  index: -1
+fringe
+  rotate: false
+  xy: 1760, 4
+  size: 244, 151
+  orig: 244, 151
+  offset: 0, 0
+  index: -1
+film
+  rotate: false
+  xy: 4, 335
+  size: 998, 121
+  orig: 998, 121
+  offset: 0, 0
+  index: -1
+glint
+  rotate: false
+  xy: 1010, 335
+  size: 92, 110
+  orig: 92, 110
+  offset: 0, 0
+  index: -1
+button
+  rotate: false
+  xy: 1110, 335
+  size: 82, 67
+  orig: 82, 67
+  offset: 0, 0
+  index: -1
+snow
+  rotate: false
+  xy: 1200, 335
+  size: 42, 32
+  orig: 42, 32
+  offset: 0, 0
+  index: -1
+shade
+  rotate: false
+  xy: 2012, 4
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,138 @@
+CitrusLion.png
+size: 1024,780
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rib
+  rotate: false
+  xy: 4, 4
+  size: 198, 372
+  orig: 198, 372
+  offset: 0, 0
+  index: -1
+lantern
+  rotate: false
+  xy: 210, 4
+  size: 536, 360
+  orig: 536, 360
+  offset: 0, 0
+  index: -1
+frame
+  rotate: false
+  xy: 4, 384
+  size: 540, 174
+  orig: 540, 174
+  offset: 0, 0
+  index: -1
+fruit
+  rotate: false
+  xy: 552, 384
+  size: 160, 160
+  orig: 160, 160
+  offset: 0, 0
+  index: -1
+fringe
+  rotate: false
+  xy: 720, 384
+  size: 66, 132
+  orig: 66, 132
+  offset: 0, 0
+  index: -1
+coin
+  rotate: false
+  xy: 794, 384
+  size: 135, 130
+  orig: 135, 130
+  offset: 0, 0
+  index: -1
+link
+  rotate: false
+  xy: 4, 566
+  size: 90, 112
+  orig: 90, 112
+  offset: 0, 0
+  index: -1
+titleW
+  rotate: false
+  xy: 102, 566
+  size: 142, 108
+  orig: 142, 108
+  offset: 0, 0
+  index: -1
+titleI
+  rotate: false
+  xy: 252, 566
+  size: 76, 108
+  orig: 76, 108
+  offset: 0, 0
+  index: -1
+titleN
+  rotate: false
+  xy: 336, 566
+  size: 116, 108
+  orig: 116, 108
+  offset: 0, 0
+  index: -1
+flower
+  rotate: false
+  xy: 460, 566
+  size: 102, 100
+  orig: 102, 100
+  offset: 0, 0
+  index: -1
+spark
+  rotate: false
+  xy: 570, 566
+  size: 78, 92
+  orig: 78, 92
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 656, 566
+  size: 90, 91
+  orig: 90, 91
+  offset: 0, 0
+  index: -1
+leaf
+  rotate: false
+  xy: 754, 566
+  size: 166, 90
+  orig: 166, 90
+  offset: 0, 0
+  index: -1
+cloud
+  rotate: false
+  xy: 4, 686
+  size: 204, 87
+  orig: 204, 87
+  offset: 0, 0
+  index: -1
+slip
+  rotate: false
+  xy: 216, 686
+  size: 32, 54
+  orig: 32, 54
+  offset: 0, 0
+  index: -1
+cap
+  rotate: false
+  xy: 256, 686
+  size: 156, 52
+  orig: 156, 52
+  offset: 0, 0
+  index: -1
+diamond
+  rotate: false
+  xy: 420, 686
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+veil
+  rotate: false
+  xy: 464, 686
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

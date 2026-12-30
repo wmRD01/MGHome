@@ -1,0 +1,124 @@
+Weighing.png
+size: 1024,984
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dial
+  rotate: false
+  xy: 3, 3
+  size: 700, 364
+  orig: 700, 364
+  offset: 0, 0
+  index: -1
+feather
+  rotate: false
+  xy: 709, 3
+  size: 155, 361
+  orig: 155, 361
+  offset: 0, 0
+  index: -1
+chain
+  rotate: false
+  xy: 870, 3
+  size: 22, 275
+  orig: 22, 275
+  offset: 0, 0
+  index: -1
+heart
+  rotate: false
+  xy: 3, 373
+  size: 200, 266
+  orig: 200, 266
+  offset: 0, 0
+  index: -1
+haze
+  rotate: false
+  xy: 209, 373
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+eye
+  rotate: false
+  xy: 471, 373
+  size: 208, 209
+  orig: 208, 209
+  offset: 0, 0
+  index: -1
+cartouche
+  rotate: false
+  xy: 3, 645
+  size: 570, 158
+  orig: 570, 158
+  offset: 0, 0
+  index: -1
+titleW
+  rotate: false
+  xy: 685, 373
+  size: 180, 148
+  orig: 180, 148
+  offset: 0, 0
+  index: -1
+titleI
+  rotate: false
+  xy: 898, 3
+  size: 82, 148
+  orig: 82, 148
+  offset: 0, 0
+  index: -1
+titleN
+  rotate: false
+  xy: 871, 373
+  size: 147, 148
+  orig: 147, 148
+  offset: 0, 0
+  index: -1
+spark
+  rotate: false
+  xy: 579, 645
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+clasp
+  rotate: false
+  xy: 697, 645
+  size: 70, 112
+  orig: 70, 112
+  offset: 0, 0
+  index: -1
+left
+  rotate: false
+  xy: 3, 809
+  size: 615, 83
+  orig: 615, 83
+  offset: 0, 0
+  index: -1
+right
+  rotate: false
+  xy: 3, 898
+  size: 615, 83
+  orig: 615, 83
+  offset: 0, 0
+  index: -1
+bowl
+  rotate: false
+  xy: 624, 809
+  size: 352, 70
+  orig: 352, 70
+  offset: 0, 0
+  index: -1
+grain
+  rotate: false
+  xy: 986, 3
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+veil
+  rotate: false
+  xy: 1012, 3
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1

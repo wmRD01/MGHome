@@ -1,0 +1,83 @@
+
+WhaleMail.png
+size: 864,968
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glass
+  rotate: false
+  xy: 4, 4
+  size: 482, 482
+  orig: 482, 482
+  offset: 0, 0
+  index: -1
+post
+  rotate: false
+  xy: 4, 494
+  size: 480, 340
+  orig: 480, 340
+  offset: 0, 0
+  index: -1
+wing
+  rotate: false
+  xy: 494, 431
+  size: 298, 206
+  orig: 298, 206
+  offset: 0, 0
+  index: -1
+fin
+  rotate: false
+  xy: 494, 650
+  size: 104, 163
+  orig: 104, 163
+  offset: 0, 0
+  index: -1
+halo
+  rotate: false
+  xy: 4, 842
+  size: 360, 120
+  orig: 360, 120
+  offset: 0, 0
+  index: -1
+bubble
+  rotate: false
+  xy: 606, 650
+  size: 96, 96
+  orig: 96, 96
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 711, 650
+  size: 64, 81
+  orig: 64, 81
+  offset: 0, 0
+  index: -1
+trail
+  rotate: false
+  xy: 492, 4
+  size: 242, 420
+  orig: 242, 420
+  offset: 0, 0
+  index: -1
+letterW
+  rotate: false
+  xy: 375, 834
+  size: 186, 128
+  orig: 186, 128
+  offset: 0, 0
+  index: -1
+letterI
+  rotate: false
+  xy: 742, 4
+  size: 104, 128
+  orig: 104, 128
+  offset: 0, 0
+  index: -1
+letterN
+  rotate: false
+  xy: 570, 834
+  size: 160, 128
+  orig: 160, 128
+  offset: 0, 0
+  index: -1
