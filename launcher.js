@@ -2,97 +2,97 @@
 
 const GAME_DETAILS = {
     M1: {
-        title: ['MAA', '冒險'],
+        title: ['猜拳神廟', '冒險'],
         english: 'Rock Paper Scissors · Temple Adventure',
-        tab: 'MAA',
+        tab: '神廟',
         genre: '猜拳冒險',
         eyebrow: 'THE TEMPLE AWAITS',
         description: '石頭、剪刀、布。\n用熟悉的猜拳，開啟一場神廟冒險。',
         theme: 'sage',
     },
     M2: {
-        title: ['MAB', '財富'],
+        title: ['星際隕石', '財富'],
         english: 'Asteroid Riches',
-        tab: 'MAB',
+        tab: '隕石',
         genre: '星際主題',
         eyebrow: 'BEYOND THE STARS',
         description: '下一段冒險，從星際出發。\n準備好探索隕石世界了嗎？',
         theme: 'space',
     },
     M3: {
-        title: ['MAC', '對決'],
+        title: ['香腸', '對決'],
         english: 'Sausage Duel',
-        tab: 'MAC',
+        tab: '香腸',
         genre: '歡樂對決',
         eyebrow: 'READY FOR THE DUEL',
         description: '歡迎來到香腸的對決舞台。\n選好遊戲，讓熱鬧開場。',
         theme: 'coral',
     },
     M4: {
-        title: ['MAD', '對決'],
+        title: ['賽博高低', '對決'],
         english: 'Cyber Hi-Lo Battle',
-        tab: 'MAD',
+        tab: '高低',
         genre: '賽博主題',
         eyebrow: 'STEP INTO THE NEON',
         description: '霓虹亮起，對決開場。\n在賽博世界，迎接下一次挑戰。',
         theme: 'violet',
     },
     M5: {
-        title: ['MAE', '寶珠'],
+        title: ['五行鳳凰', '寶珠'],
         english: 'Phoenix of Five Elemental Orbs',
-        tab: 'MAE',
+        tab: '鳳凰',
         genre: '五行主題',
         eyebrow: 'RISE WITH THE PHOENIX',
         description: '五行交會，鳳凰登場。\n展開屬於你的寶珠冒險。',
         theme: 'ember',
     },
     M6: {
-        title: ['MAF', '擲幣'],
+        title: ['霓虹', '擲幣'],
         english: 'Neon Coin Flip',
-        tab: 'MAF',
+        tab: '硬幣',
         genre: '硬幣主題',
         eyebrow: 'A MOMENT IN THE AIR',
         description: '硬幣翻轉，霓虹閃耀。\n讓下一場遊戲，從這裡開始。',
         theme: 'teal',
     },
     M7: {
-        title: ['MAG', '馬戲團'],
+        title: ['神秘球', '馬戲團'],
         english: 'Mystery Balls Circus',
-        tab: 'MAG',
+        tab: '馬戲團',
         genre: '馬戲團主題',
         eyebrow: 'WELCOME TO THE CIRCUS',
         description: '燈光亮起，馬戲團開幕。\n一起走進神秘球的世界。',
         theme: 'rose',
     },
     M8: {
-        title: ['MAH', '探險'],
+        title: ['尋寶', '探險'],
         english: 'Treasure Quest',
-        tab: 'MAH',
+        tab: '尋寶',
         genre: '寶藏主題',
         eyebrow: 'FOLLOW THE TREASURE',
         description: '下一段旅程，通往未知的寶藏。\n準備出發，展開尋寶探險。',
         theme: 'ocean',
     },
     M9: {
-        title: ['MAI', '驚喜籤'],
+        title: ['香蕉', '驚喜籤'],
         english: 'Banana Pull Tabs',
-        tab: 'MAI',
+        tab: '香蕉',
         genre: '香蕉主題',
         eyebrow: 'A LITTLE TROPICAL SURPRISE',
         description: '一點熱帶風情，一份遊戲驚喜。\n歡迎來到香蕉的歡樂世界。',
         theme: 'olive',
     },
     M10: {
-        title: ['MWA', '大師'],
+        title: ['骰子高塔', '大師'],
         english: 'Tower of Dice Master',
-        tab: 'MWA',
+        tab: '骰塔',
         genre: '骰子主題',
         eyebrow: 'ONE TOWER. MANY POSSIBILITIES.',
         description: '走進骰子高塔，迎接新的挑戰。\n下一場冒險，正在等你。',
         theme: 'slate',
     },
     AI: {
-        title: ['百家樂 百家樂', '牌桌'],
+        title: ['AI 百家樂', '牌桌'],
         english: 'AI Baccarat Table Game',
         tab: '百家樂',
         genre: '牌桌主題',
@@ -101,126 +101,145 @@ const GAME_DETAILS = {
         theme: 'emerald',
     },
     AI_M0: {
-        title: ['AI', 'M0'],
-        english: 'AI M0',
-        tab: 'M0',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSO009',
+        title: ['月夜', '祭典'],
+        english: 'Moonlit Matsuri · Red Oni vs White Fox',
+        tab: '月夜祭典',
+        genre: '猜拳主題',
+        eyebrow: 'MOONLIT MATSURI',
+        description: '赤鬼與白狐在月夜祭典猜拳。\n選好手勢，展開這一局。',
         theme: 'emerald',
     },
     AI_M1: {
-        title: ['AI', 'M1'],
-        english: 'AI M1',
-        tab: 'M1',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSP004',
+        title: ['一籠', '好運'],
+        english: 'Basket of Luck',
+        tab: '一籠好運',
+        genre: '開籠主題',
+        eyebrow: 'A BASKET OF LUCK',
+        description: '黑貓師傅掀開蒸籠。\n看看這一籠開出什麼好運。',
         theme: 'emerald',
     },
     AI_M2: {
-        title: ['AI', 'M2'],
-        english: 'AI M2',
-        tab: 'M2',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSO010',
+        title: ['龍虎', '奧義'],
+        english: 'Dragon Tiger Ultimate',
+        tab: '龍虎奧義',
+        genre: '對決主題',
+        eyebrow: 'DRAGON TIGER ULTIMATE',
+        description: '水龍與火虎在神殿擂台對招。\n選邊下注，看誰使出奧義。',
         theme: 'emerald',
     },
     AI_M3: {
-        title: ['AI', 'M3'],
-        english: 'AI M3',
-        tab: 'M3',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSO011',
+        title: ['諸神', '對決'],
+        english: 'Duel of the Gods',
+        tab: '諸神對決',
+        genre: '對決主題',
+        eyebrow: 'DUEL OF THE GODS',
+        description: '洛基與索爾在峽灣競技場對決。\n押中勝方，看諸神交鋒。',
         theme: 'emerald',
     },
     AI_M4: {
-        title: ['AI', 'M4'],
-        english: 'AI M4',
-        tab: 'M4',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSP005',
+        title: ['雪怪', '快拍'],
+        english: 'Yeti Snapshot',
+        tab: '雪怪快拍',
+        genre: '快拍主題',
+        eyebrow: 'YETI SNAPSHOT',
+        description: '雪山上按下快門。\n看看相紙顯影後是誰入鏡。',
         theme: 'emerald',
     },
     AI_M5: {
-        title: ['AI', 'M5'],
-        english: 'AI M5',
-        tab: 'M5',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSP006',
+        title: ['深海', '郵局'],
+        english: 'Deep Sea Post',
+        tab: '深海郵局',
+        genre: '收信主題',
+        eyebrow: 'DEEP SEA POST',
+        description: '深海郵局開始收信。\n打開郵箱，看看這次送來什麼。',
         theme: 'emerald',
     },
     AI_M6: {
-        title: ['AI', 'M6'],
-        english: 'AI M6',
-        tab: 'M6',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSO012',
+        title: ['醒獅', '藏桔'],
+        english: 'Lucky Lion Shuffle',
+        tab: '醒獅藏桔',
+        genre: '猜位主題',
+        eyebrow: 'LUCKY LION SHUFFLE',
+        description: '三頭醒獅換位之後。\n猜猜金桔藏在哪一頭下面。',
         theme: 'emerald',
     },
     AI_M7: {
-        title: ['AI', 'M7'],
-        english: 'AI M7',
-        tab: 'M7',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSL002',
+        title: ['羽蛇', '神諭'],
+        english: 'Feathered Oracle',
+        tab: '羽蛇神諭',
+        genre: '揭印主題',
+        eyebrow: 'FEATHERED ORACLE',
+        description: '雨林神殿前揭開三條封紙。\n看看羽蛇神諭帶來什麼結果。',
         theme: 'emerald',
     },
     AI_M8: {
-        title: ['AI', 'M8'],
-        english: 'AI M8',
-        tab: 'M8',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSP007',
+        title: ['冥府', '秘匣'],
+        english: 'Underworld Coffer',
+        tab: '冥府秘匣',
+        genre: '開匣主題',
+        eyebrow: 'UNDERWORLD COFFER',
+        description: '阿努比斯守護的墓室裡。\n啟封秘匣，看看升起什麼寶物。',
         theme: 'emerald',
     },
     AI_M9: {
-        title: ['AI', 'M9'],
-        english: 'AI M9',
-        tab: 'M9',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        code: 'MSO013',
+        title: ['翻面', '派對'],
+        english: '翻面派對',
+        tab: '翻面派對',
+        genre: '翻面主題',
+        eyebrow: 'FLIP PARTY',
+        description: '藍鯊與粉兔守著雙面唱片。\n押一面，看停下來的花色。',
         theme: 'emerald',
     },
     AI_M10: {
-        title: ['AI', 'M10'],
-        english: 'AI M10',
-        tab: 'M10',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        title: ['刺蝟', '花園'],
+        english: 'Hedgehog Garden',
+        tab: '刺蝟花園',
+        genre: '花園主題',
+        eyebrow: 'HEDGEHOG GARDEN',
+        description: '刺蝟花園裡花苞正要展開。\n看看這一局開出哪一種花。',
         theme: 'emerald',
     },
     AI_M11: {
-        title: ['AI', 'M11'],
-        english: 'AI M11',
-        tab: 'M11',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        title: ['海月', '燈船'],
+        english: 'Moonjelly Lantern Boat',
+        tab: '海月燈船',
+        genre: '燈船主題',
+        eyebrow: 'MOONJELLY LANTERN BOAT',
+        description: '海月燈船亮起燈火。\n看看這一局停在哪一種燈色。',
         theme: 'emerald',
     },
     AI_M12: {
-        title: ['AI', 'M12'],
-        english: 'AI M12',
-        tab: 'M12',
-        genre: '遊戲入口',
-        eyebrow: 'A NEW ADVENTURE',
-        description: '新的遊戲，新的開始。\n選好入口，展開下一場冒險。',
+        title: ['海鳥', '郵局'],
+        english: 'Seabird Post',
+        tab: '海鳥郵局',
+        genre: '郵票主題',
+        eyebrow: 'SEABIRD POST',
+        description: '海鳥郵局送來一張郵票。\n揭開三列，看看有沒有連線。',
+        theme: 'emerald',
+    },
+    AI_M13: {
+        title: ['金烏', '秘卷'],
+        english: 'Dawn Crow',
+        tab: '金烏秘卷',
+        genre: '秘卷主題',
+        eyebrow: 'DAWN CROW',
+        description: '金烏守著黎明秘卷。\n揭開之後，看看這一局的結果。',
         theme: 'emerald',
     },
     SI8: {
-        title: ['MZA', '風暴'],
+        title: ['金融', '風暴'],
         english: 'Crash Market',
-        tab: 'MZA',
+        tab: '金融風暴',
         genre: '市場主題',
         eyebrow: 'WATCH THE MARKET MOVE',
         description: '市場起伏，節奏瞬息萬變。\n從這裡進入 Crash Market。',
@@ -354,7 +373,8 @@ function createEntry(game, index) {
     card.classList.add(`theme-${detail.theme}`);
     card.dataset.gameId = game.id;
     card.setAttribute('aria-labelledby', `title-${game.id}`);
-    card.querySelector('.game-id').textContent = game.id;
+    const displayCode = detail.code || game.id;
+    card.querySelector('.game-id').textContent = displayCode;
     card.querySelector('.game-eyebrow').textContent = detail.eyebrow;
     const title = card.querySelector('.game-title');
     title.id = `title-${game.id}`;
@@ -372,7 +392,7 @@ function createEntry(game, index) {
     card.querySelector('.genre-tag').textContent = detail.genre;
     const button = card.querySelector('.launch-button');
     button.href = launchHref(game);
-    button.setAttribute('aria-label', `開始遊戲：${game.id} ${detail.title.join('')}`);
+    button.setAttribute('aria-label', `開始遊戲：${displayCode} ${detail.title.join('')}`);
     const art = card.querySelector('.game-art');
     if (game.id === 'M1') art.append(document.getElementById('m1-art-template').content.cloneNode(true));
     else if (window.CocosGameArt && Object.hasOwn(window.CocosGameArt, game.id)) {
@@ -389,14 +409,14 @@ function createEntry(game, index) {
             if (art.querySelector('.fallback-art')) return;
             const fallback = document.createElement('span');
             fallback.className = 'fallback-art';
-            fallback.textContent = game.id;
+            fallback.textContent = displayCode;
             art.prepend(fallback);
         }, { once: true });
         art.append(img);
     } else {
         const fallback = document.createElement('span');
         fallback.className = 'fallback-art';
-        fallback.textContent = game.id;
+        fallback.textContent = displayCode;
         art.append(fallback);
     }
     const edition = document.createElement('span');
@@ -408,10 +428,10 @@ function createEntry(game, index) {
     tab.href = `#${card.id}`;
     tab.dataset.gameId = game.id;
     tab.draggable = false;
-    tab.setAttribute('aria-label', `${game.id} ${detail.title.join('')}，前往遊戲入口`);
+    tab.setAttribute('aria-label', `${displayCode} ${detail.title.join('')}，前往遊戲入口`);
     const code = document.createElement('span');
     code.className = 'tab-code';
-    code.textContent = game.id;
+    code.textContent = displayCode;
     const label = document.createElement('span');
     label.className = 'tab-name';
     label.textContent = detail.tab;

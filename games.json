@@ -1,7 +1,8 @@
 {
-  "games": [{
+  "games": [
+    {
       "id": "M1",
-      "name": "MAA",
+      "name": "猜拳神廟冒險",
       "subtitle": "Rock Paper Scissors · Temple Adventure",
       "folder": "M1_RockPaperScissorsTempleAdventure",
       "url": "./M1_RockPaperScissorsTempleAdventure/web-mobile/index.html",
@@ -72,108 +73,125 @@
       "available": true
     },
     {
+      "id": "M10",
+      "name": "骰塔大師",
+      "subtitle": "Tower of Dice Master",
+      "folder": "M10_TowerOfDiceMaster",
+      "url": "./M10_TowerOfDiceMaster/web-mobile/index.html",
+      "available": true
+    },
+    {
       "id": "AI_M0",
-      "name": "AI M0",
-      "subtitle": "AI M0",
+      "name": "月夜祭典",
+      "subtitle": "Moonlit Matsuri",
       "folder": "BMS1GAI_M0",
       "url": "./BMS1GAI_M0/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M1",
-      "name": "AI M1",
-      "subtitle": "AI M1",
+      "name": "一籠好運",
+      "subtitle": "Basket of Luck",
       "folder": "BMS1GAI_M1",
       "url": "./BMS1GAI_M1/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M2",
-      "name": "AI M2",
-      "subtitle": "AI M2",
+      "name": "龍虎奧義",
+      "subtitle": "Dragon Tiger Ultimate",
       "folder": "BMS1GAI_M2",
       "url": "./BMS1GAI_M2/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M3",
-      "name": "AI M3",
-      "subtitle": "AI M3",
+      "name": "諸神對決",
+      "subtitle": "Duel of the Gods",
       "folder": "BMS1GAI_M3",
       "url": "./BMS1GAI_M3/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M4",
-      "name": "AI M4",
-      "subtitle": "AI M4",
+      "name": "雪怪快拍",
+      "subtitle": "Yeti Snapshot",
       "folder": "BMS1GAI_M4",
       "url": "./BMS1GAI_M4/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M5",
-      "name": "AI M5",
-      "subtitle": "AI M5",
+      "name": "深海郵局",
+      "subtitle": "Deep Sea Post",
       "folder": "BMS1GAI_M5",
       "url": "./BMS1GAI_M5/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M6",
-      "name": "AI M6",
-      "subtitle": "AI M6",
+      "name": "醒獅藏桔",
+      "subtitle": "Lucky Lion Shuffle",
       "folder": "BMS1GAI_M6",
       "url": "./BMS1GAI_M6/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M7",
-      "name": "AI M7",
-      "subtitle": "AI M7",
+      "name": "羽蛇神諭",
+      "subtitle": "Feathered Oracle",
       "folder": "BMS1GAI_M7",
       "url": "./BMS1GAI_M7/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M8",
-      "name": "AI M8",
-      "subtitle": "AI M8",
+      "name": "冥府秘匣",
+      "subtitle": "Underworld Coffer",
       "folder": "BMS1GAI_M8",
       "url": "./BMS1GAI_M8/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M9",
-      "name": "AI M9",
-      "subtitle": "AI M9",
+      "name": "翻面派對",
+      "subtitle": "翻面派對",
       "folder": "BMS1GAI_M9",
       "url": "./BMS1GAI_M9/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M10",
-      "name": "AI M10",
-      "subtitle": "AI M10",
+      "name": "刺蝟花園",
+      "subtitle": "Hedgehog Garden",
       "folder": "BMS1GAI_M10",
       "url": "./BMS1GAI_M10/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M11",
-      "name": "AI M11",
-      "subtitle": "AI M11",
+      "name": "海月燈船",
+      "subtitle": "Moonjelly Lantern Boat",
       "folder": "BMS1GAI_M11",
       "url": "./BMS1GAI_M11/web-mobile/index.html",
       "available": true
     },
     {
       "id": "AI_M12",
-      "name": "AI M12",
-      "subtitle": "AI M12",
+      "name": "海鳥郵局",
+      "subtitle": "Seabird Post",
       "folder": "BMS1GAI_M12",
       "url": "./BMS1GAI_M12/web-mobile/index.html",
       "available": true
+    },
+    {
+      "id": "AI_M13",
+      "name": "金烏秘卷",
+      "subtitle": "Dawn Crow",
+      "folder": "BMS1GAI_M13",
+      "url": "./BMS1GAI_M13/web-mobile/index.html",
+      "available": false,
+      "comingSoon": true
     },
     {
       "id": "SI8",
